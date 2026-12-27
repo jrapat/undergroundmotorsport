@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Underground Motorsport (UGM) | Renkaat, Vanteet & Rengastyöt Kerava</title>
-  <meta name="description" content="Underground Motorsport – Renkaat, kevytmetallivanteet, rengastyöt, vanneoikaisut ja kausisäilytys Keravalla vuodesta 2004. Hae sopivat tuotteet rekisterinumerolla. Nopea toimitus useasta tukusta.">
+  <title>Underground Motorsport (UGM) | Renkaat, Vanteet &amp; Rengastyöt Kerava</title>
+  <meta name="description" content="Underground Motorsport – Renkaat, kevytmetallivanteet, rengastyöt, vanneoikaisut ja kausisäilytys Keravalla vuodesta 2004. Toimitus koko Suomeen useasta tukusta.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://undergroundmotorsport.net/">
 
   <!-- Open Graph / Social Media SEO -->
-  <meta property="og:title" content="Underground Motorsport | Renkaat, Vanteet & Rengastyöt Kerava">
-  <meta property="og:description" content="Suomen ja Euroopan parhaat tukkuvalikoimat yhdessä osoitteessa. Rekisterinumerohaku ja täyden palvelun rengashalli Keravalla.">
+  <meta property="og:title" content="Underground Motorsport | Renkaat, Vanteet &amp; Rengastyöt Kerava">
+  <meta property="og:description" content="Suomen ja Euroopan tukkuvalikoimat yhdessä osoitteessa. Asennushalli Keravalla ja toimitus koko Suomeen.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fi_FI">
 
@@ -30,18 +30,18 @@
             display: ['Space Grotesk', 'sans-serif'],
           },
           colors: {
-            obsidian: '#0B0D10',
-            slatecard: '#13171E',
-            slateborder: '#222834',
-            racing: '#FF4D1D',
-            racinghover: '#E03E12',
+            obsidian: '#09090B',
+            slatecard: '#14161A',
+            slateborder: '#2A2E37',
+            gold: '#D4AF37',
+            goldhover: '#E5C158',
           }
         }
       }
     }
   </script>
 
-  <!-- Schema.org JSON-LD: Paikallinen SEO (AutoRepair & TireShop) Googlen hakutuloksiin -->
+  <!-- Schema.org JSON-LD: Paikallinen SEO (AutoRepair & TireShop) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -66,13 +66,10 @@
       "latitude": 60.4028,
       "longitude": 25.1050
     },
-    "areaServed": [
-      { "@type": "City", "name": "Kerava" },
-      { "@type": "City", "name": "Tuusula" },
-      { "@type": "City", "name": "Järvenpää" },
-      { "@type": "City", "name": "Vantaa" },
-      { "@type": "City", "name": "Sipoo" }
-    ],
+    "areaServed": {
+      "@type": "Country",
+      "name": "FI"
+    },
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
@@ -110,264 +107,208 @@
 
   <style>
     body {
-      background-color: #0B0D10;
-      color: #F3F4F6;
+      background-color: #09090B;
+      color: #E5E7EB;
       overflow-x: hidden;
     }
     .hero-grid-bg {
-      background-image: 
-        radial-gradient(circle at 75% 20%, rgba(255, 77, 29, 0.14), transparent 45%),
-        radial-gradient(circle at 15% 80%, rgba(16, 185, 129, 0.06), transparent 40%),
-        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-image:
+        radial-gradient(circle at 75% 20%, rgba(212, 175, 55, 0.14), transparent 45%),
+        radial-gradient(circle at 15% 80%, rgba(156, 163, 175, 0.08), transparent 40%),
+        linear-gradient(to right, rgba(212, 175, 55, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(212, 175, 55, 0.04) 1px, transparent 1px);
       background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
     }
     .glass-card {
-      background: rgba(19, 23, 30, 0.88);
+      background: rgba(20, 22, 26, 0.92);
       backdrop-filter: blur(12px);
-      border: 1px solid #222834;
+      border: 1px solid #2A2E37;
+      box-shadow: inset 0 1px 0 rgba(229, 193, 88, 0.16);
     }
-    /* Custom scrollbar */
     ::-webkit-scrollbar {
       width: 8px;
     }
     ::-webkit-scrollbar-track {
-      background: #0B0D10;
+      background: #09090B;
     }
     ::-webkit-scrollbar-thumb {
-      background: #222834;
+      background: #2A2E37;
       border-radius: 9999px;
     }
     ::-webkit-scrollbar-thumb:hover {
-      background: #FF4D1D;
+      background: #D4AF37;
     }
   </style>
 </head>
-<body class="antialiased selection:bg-racing selection:text-white">
+<body class="antialiased selection:bg-gold selection:text-obsidian">
 
-  <!-- YLÄPALKKI (Utility Bar: Paikallinen SEO + Yhteystiedot + Prototyyppi-info) -->
-  <div class="bg-[#080A0C] border-b border-slateborder text-xs text-gray-400">
+  <!-- YLÄPALKKI -->
+  <div class="bg-[#050507] border-b border-slateborder text-xs text-gray-400">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
       <div class="flex flex-wrap items-center gap-4 sm:gap-6">
         <span class="flex items-center gap-1.5 text-gray-300">
-          <svg class="w-3.5 h-3.5 text-racing" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-          Haapaniitynkatu 6, 04230 Kerava
+          <svg class="w-3.5 h-3.5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          Halli: Haapaniitynkatu 6, 04230 Kerava
         </span>
         <span class="hidden md:flex items-center gap-1.5">
-          <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          <svg class="w-3.5 h-3.5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
           Avoinna Ma–Pe 9.00–17.00
         </span>
-        <a href="tel:+358456307514" class="flex items-center gap-1.5 text-white font-medium hover:text-racing transition">
-          <svg class="w-3.5 h-3.5 text-racing" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+        <a href="tel:+358456307514" class="flex items-center gap-1.5 text-white font-medium hover:text-gold transition">
+          <svg class="w-3.5 h-3.5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
           045 630 7514
         </a>
       </div>
       <div class="flex items-center gap-3">
-        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 font-medium">
-          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-          Palvellut jo vuodesta 2004
+        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-gold/10 text-gold border border-gold/30 font-medium">
+          <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+          Palvellut vuodesta 2004
         </span>
       </div>
     </div>
   </div>
 
-  <!-- PÄÄVALIKKO (Sticky Navigation – Selkeä, yksi yhtenäinen valikko) -->
-  <header class="sticky top-0 z-40 bg-obsidian/90 backdrop-blur-md border-b border-slateborder">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 py-3.5 flex items-center justify-between gap-4">
-      <!-- Logo -->
+  <!-- PÄÄVALIKKO -->
+  <header class="sticky top-0 z-40 bg-obsidian/92 backdrop-blur-md border-b border-slateborder">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between gap-4">
       <a href="#" class="flex items-center gap-3 group">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-racing to-orange-700 flex items-center justify-center font-display font-bold text-white text-lg tracking-tighter shadow-lg shadow-racing/20 group-hover:scale-105 transition">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-goldhover via-gold to-[#9A7B1E] flex items-center justify-center font-display font-bold text-obsidian text-lg tracking-tighter shadow-lg shadow-gold/15 group-hover:scale-105 transition">
           UGM
         </div>
         <div>
           <span class="font-display font-bold text-lg sm:text-xl tracking-tight text-white block leading-none">
             UNDERGROUND
           </span>
-          <span class="text-[11px] font-semibold tracking-[0.22em] text-racing uppercase block mt-0.5">
+          <span class="text-[11px] font-semibold tracking-[0.22em] text-gold uppercase block mt-0.5">
             Motorsport
           </span>
         </div>
       </a>
 
-      <!-- Desktop-navigaatio -->
       <nav aria-label="Päävalikko" class="hidden lg:flex items-center gap-7 text-sm font-medium text-gray-300">
-        <a href="#tuotteet" onclick="filterCatalog('tire')" class="hover:text-white transition">Renkaat</a>
-        <a href="#tuotteet" onclick="filterCatalog('wheel')" class="hover:text-white transition">Vanteet</a>
-        <a href="#seo-suositut" class="hover:text-white transition">Autokohtaiset osat</a>
-        <a href="#palvelut" class="hover:text-white transition">Asennuspalvelut</a>
-        <a href="#palvelut" class="hover:text-white transition">Vaihtoautot</a>
-        <a href="#yhteystiedot" class="hover:text-white transition">Yhteystiedot</a>
+        <a href="#tuotteet" onclick="filterCatalog('tire')" class="hover:text-gold transition">Renkaat</a>
+        <a href="#tuotteet" onclick="filterCatalog('wheel')" class="hover:text-gold transition">Vanteet</a>
+        <a href="#seo-suositut" class="hover:text-gold transition">Autokohtaiset osat</a>
+        <a href="#palvelut" class="hover:text-gold transition">Asennuspalvelut</a>
+        <a href="#yhteystiedot" class="hover:text-gold transition">Yhteystiedot</a>
       </nav>
 
-      <!-- Toiminnot: Ajanvaraus + Ostoskori + Mobiilivalikko -->
       <div class="flex items-center gap-2.5 sm:gap-3">
-        <button onclick="openBookingModal('Rengastyöt / Asennusaika')" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slatecard hover:bg-[#1A202A] border border-slateborder text-sm font-medium text-white transition">
-          <svg class="w-4 h-4 text-racing" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+        <button id="auth-btn" onclick="handleAuthClick()" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-obsidian hover:bg-[#1E222A] border border-slateborder text-xs sm:text-sm font-medium text-gray-200 transition">
+          Kirjaudu sisään
+        </button>
+
+        <button onclick="openBookingModal('Rengastyöt / Asennusaika')" class="hidden md:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slatecard hover:bg-[#1E222A] border border-gold/30 text-sm font-medium text-white transition">
+          <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
           Varaa aika
         </button>
 
-        <button onclick="toggleCart()" aria-label="Avaa ostoskori" class="relative inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-racing hover:bg-racinghover text-white text-sm font-semibold shadow-lg shadow-racing/25 transition">
+        <button onclick="toggleCart()" aria-label="Avaa ostoskori" class="relative inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gold hover:bg-goldhover text-obsidian text-sm font-semibold shadow-lg shadow-gold/20 transition">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
           <span class="hidden sm:inline">Kori</span>
-          <span id="cart-badge" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-obsidian text-white text-xs font-bold">
+          <span id="cart-badge" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-obsidian text-gold text-xs font-bold">
             0
           </span>
         </button>
 
-        <!-- Mobiilivalikon nappi -->
-        <button onclick="toggleMobileMenu()" aria-label="Valikko" class="lg:hidden p-2.5 rounded-xl bg-slatecard border border-slateborder text-gray-300 hover:text-white">
+        <button onclick="toggleMobileMenu()" aria-label="Valikko" class="lg:hidden p-2.5 rounded-xl bg-slatecard border border-slateborder text-gray-300 hover:text-gold">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
       </div>
     </div>
 
-    <!-- Mobiilivalikko -->
     <div id="mobile-menu" class="hidden lg:hidden border-t border-slateborder bg-slatecard px-4 py-4 space-y-2">
       <a href="#tuotteet" onclick="filterCatalog('tire'); toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-gray-200 hover:bg-obsidian font-medium">Renkaat</a>
       <a href="#tuotteet" onclick="filterCatalog('wheel'); toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-gray-200 hover:bg-obsidian font-medium">Vanteet</a>
       <a href="#seo-suositut" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-gray-200 hover:bg-obsidian font-medium">Autokohtaiset osat</a>
-      <a href="#palvelut" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-gray-200 hover:bg-obsidian font-medium">Asennuspalvelut & Hinnasto</a>
+      <a href="#palvelut" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-gray-200 hover:bg-obsidian font-medium">Asennuspalvelut &amp; Hinnasto</a>
       <a href="#yhteystiedot" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-gray-200 hover:bg-obsidian font-medium">Yhteystiedot</a>
-      <button onclick="toggleMobileMenu(); openBookingModal('Rengastyöt / Asennusaika')" class="w-full mt-2 px-4 py-3 rounded-xl bg-racing text-white font-semibold text-center">
+      <button id="mobile-auth-btn" onclick="toggleMobileMenu(); handleAuthClick()" class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-slateborder text-gray-200 font-medium text-center">
+        Kirjaudu sisään
+      </button>
+      <button onclick="toggleMobileMenu(); openBookingModal('Rengastyöt / Asennusaika')" class="w-full mt-2 px-4 py-3 rounded-xl bg-gold text-obsidian font-semibold text-center">
         Varaa asennusaika Keravalle
       </button>
     </div>
   </header>
 
   <main>
-    <!-- HERO & INTERAKTIIVINEN REKISTERINUMERO- / RENGAS- / VANNEHAKU -->
+    <!-- HERO & HAKUKONE -->
     <section class="hero-grid-bg border-b border-slateborder pt-10 pb-16 sm:pt-16 sm:pb-24">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid lg:grid-cols-12 gap-10 lg:gap-8 items-center">
-          
-          <!-- Vasen palsta: Arvolupaus & SEO-pääotsikko (H1) -->
+
           <div class="lg:col-span-6 space-y-6">
-            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slatecard border border-slateborder text-xs font-medium text-gray-300">
-              <span class="px-2 py-0.5 rounded-full bg-racing/20 text-racing font-semibold">UUSI VERKKOKAUPPA</span>
-              <span>Suomen & Euroopan tukkuvarastot yhdessä haussa</span>
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slatecard border border-gold/30 text-xs font-medium text-gray-200">
+              <span class="px-2 py-0.5 rounded-full bg-gold/20 text-gold font-semibold">PROTOTYYPPI</span>
+              <span>Asennushalli Keravalla • Toimitus koko Suomeen</span>
             </div>
 
             <h1 class="font-display text-3xl sm:text-5xl lg:text-[52px] font-bold tracking-tight text-white leading-[1.1]">
-              Löydä sopivat <span class="text-racing">renkaat ja vanteet</span> sekunneissa.
+              Renkaat ja vanteet <span class="text-gold">useasta tukusta</span> selkeästi.
             </h1>
 
-            <p class="text-base sm:text-lg text-gray-400 max-w-xl leading-relaxed">
-              Yhdistämme automaattisesti usean eri tukun valikoimat ja saldot – näet aina parhaan hinnan, tarkan sopivuuden autoosi ja nopeimman toimitusajan joko kotiovelle tai valmiiksi asennettuna <strong class="text-gray-200 font-medium">Keravan hallillamme</strong>.
+            <p class="text-base sm:text-lg text-gray-300 max-w-xl leading-relaxed">
+              Yhdistämme eri tukkujen valikoimat ja saldot samaan näkymään ilman roskadataa. Asennus- ja vannepalvelut toimivat <strong class="text-white font-medium">Keravalla (Haapaniitynkatu 6)</strong>, ja verkkokauppa toimittaa koko Suomeen.
             </p>
 
-            <!-- Luottamuselementit -->
             <div class="grid grid-cols-3 gap-3 sm:gap-5 pt-2 max-w-lg">
-              <div class="p-3.5 rounded-xl bg-slatecard/70 border border-slateborder">
-                <div class="font-display font-bold text-xl sm:text-2xl text-white">20+ v.</div>
+              <div class="p-3.5 rounded-xl bg-slatecard/80 border border-slateborder">
+                <div class="font-display font-bold text-xl sm:text-2xl text-gold">20+ v.</div>
                 <div class="text-xs text-gray-400 mt-0.5">Kokemus alalta</div>
               </div>
-              <div class="p-3.5 rounded-xl bg-slatecard/70 border border-slateborder">
-                <div class="font-display font-bold text-xl sm:text-2xl text-emerald-400">1–3 pv</div>
-                <div class="text-xs text-gray-400 mt-0.5">Nopea toimitus</div>
+              <div class="p-3.5 rounded-xl bg-slatecard/80 border border-slateborder">
+                <div class="font-display font-bold text-xl sm:text-2xl text-white">1–3 pv</div>
+                <div class="text-xs text-gray-400 mt-0.5">Toimitus Suomeen</div>
               </div>
-              <div class="p-3.5 rounded-xl bg-slatecard/70 border border-slateborder">
-                <div class="font-display font-bold text-xl sm:text-2xl text-white">100%</div>
-                <div class="text-xs text-gray-400 mt-0.5">Sopivuustakuu</div>
+              <div class="p-3.5 rounded-xl bg-slatecard/80 border border-slateborder">
+                <div class="font-display font-bold text-xl sm:text-2xl text-gold">Kerava</div>
+                <div class="text-xs text-gray-400 mt-0.5">Oma asennushalli</div>
               </div>
             </div>
           </div>
 
-          <!-- Oikea palsta: Interaktiivinen 3-välilehtinen Fitment-hakukone -->
+          <!-- Hakukone -->
           <div class="lg:col-span-6">
-            <div class="glass-card rounded-2xl p-5 sm:p-7 shadow-2xl shadow-black/60">
-              <!-- Hakuvälilehdet -->
+            <div class="glass-card rounded-2xl p-5 sm:p-7 shadow-2xl shadow-black/70">
               <div role="tablist" class="grid grid-cols-3 gap-1.5 p-1.5 rounded-xl bg-obsidian border border-slateborder mb-6">
-                <button id="tab-plate" role="tab" aria-selected="true" onclick="switchSearchTab('plate')" class="py-2.5 px-3 rounded-lg text-xs sm:text-sm font-semibold bg-racing text-white shadow transition">
-                  Rekisterinumero
-                </button>
-                <button id="tab-tire" role="tab" aria-selected="false" onclick="switchSearchTab('tire')" class="py-2.5 px-3 rounded-lg text-xs sm:text-sm font-semibold text-gray-400 hover:text-white transition">
+                <button id="tab-tire" role="tab" aria-selected="true" onclick="switchSearchTab('tire')" class="py-2.5 px-3 rounded-lg text-xs sm:text-sm font-semibold bg-gold text-obsidian shadow transition">
                   Rengashaku
                 </button>
                 <button id="tab-wheel" role="tab" aria-selected="false" onclick="switchSearchTab('wheel')" class="py-2.5 px-3 rounded-lg text-xs sm:text-sm font-semibold text-gray-400 hover:text-white transition">
                   Vannehaku
                 </button>
+                <button id="tab-plate" role="tab" aria-selected="false" onclick="switchSearchTab('plate')" class="py-2.5 px-3 rounded-lg text-xs sm:text-sm font-semibold text-gray-400 hover:text-white transition">
+                  Rekisteri (Demo)
+                </button>
               </div>
 
-              <!-- VÄLILEHTI 1: Rekisterinumerohaku (Demo) -->
-              <div id="panel-plate" class="space-y-5">
-                <div>
-                  <label for="plate-input" class="block text-sm font-medium text-gray-300 mb-2">
-                    Syötä auton rekisterinumero (Traficom-rajapinta)
-                  </label>
-                  <div class="flex flex-col sm:flex-row gap-3">
-                    <!-- Suomalainen rekisterikilpi-tyylinen syöttökenttä -->
-                    <div class="flex items-stretch flex-1 rounded-xl overflow-hidden border-2 border-slateborder focus-within:border-racing bg-white">
-                      <div class="w-11 bg-[#003399] text-white flex flex-col items-center justify-center py-1.5 select-none">
-                        <span class="text-[9px] leading-none mb-0.5">🇪🇺</span>
-                        <span class="text-[11px] font-bold tracking-wider">FIN</span>
-                      </div>
-                      <input id="plate-input" type="text" maxlength="8" placeholder="ABC-123" class="w-full px-4 py-3 text-xl font-display font-bold tracking-widest uppercase text-gray-900 placeholder-gray-400 focus:outline-none">
-                    </div>
-                    <button onclick="searchByPlate()" class="px-6 py-3.5 rounded-xl bg-racing hover:bg-racinghover text-white font-semibold text-sm sm:text-base transition flex items-center justify-center gap-2 shrink-0">
-                      <span>Hae sopivat</span>
-                      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                    </button>
-                  </div>
-                </div>
-
-                <!-- Pikavalinta-esimerkit esittelyä varten -->
-                <div class="pt-1">
-                  <span class="text-xs text-gray-400 block mb-2">Kokeile esimerkkiautoja yhdellä klikkauksella:</span>
-                  <div class="flex flex-wrap gap-2">
-                    <button onclick="quickPlate('TES-326')" class="px-3 py-1.5 rounded-lg bg-obsidian hover:bg-[#1A202A] border border-slateborder text-xs text-gray-300 transition">
-                      <strong class="text-white">TES-326</strong> • Tesla Model 3 (235/45 R18)
-                    </button>
-                    <button onclick="quickPlate('BMW-330')" class="px-3 py-1.5 rounded-lg bg-obsidian hover:bg-[#1A202A] border border-slateborder text-xs text-gray-300 transition">
-                      <strong class="text-white">BMW-330</strong> • BMW 3-sarja (5x112)
-                    </button>
-                    <button onclick="quickPlate('VAG-205')" class="px-3 py-1.5 rounded-lg bg-obsidian hover:bg-[#1A202A] border border-slateborder text-xs text-gray-300 transition">
-                      <strong class="text-white">VAG-205</strong> • VW Golf / Octavia (205/55 R16)
-                    </button>
-                  </div>
-                </div>
-
-                <!-- Löydetyn ajoneuvon tekninen kortti -->
-                <div id="vehicle-result-banner" class="hidden p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-sm">
-                  <div class="flex items-start justify-between gap-2">
-                    <div>
-                      <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Ajoneuvo tunnistettu</span>
-                      <h3 id="vehicle-name" class="font-display font-bold text-white text-base mt-0.5">Tesla Model 3 Long Range AWD</h3>
-                      <p id="vehicle-specs" class="text-xs text-gray-300 mt-1">Pulttijako: 5x114.3 • Keskireikä: 64.1 mm • Suosituskoko: 235/45 R18</p>
-                    </div>
-                    <button onclick="resetFilters()" class="text-xs text-gray-400 hover:text-white underline shrink-0">Tyhjennä</button>
-                  </div>
-                </div>
-              </div>
-
-              <!-- VÄLILEHTI 2: Rengashaku (Normalisoidut koot – ei traktorinrenkaita!) -->
-              <div id="panel-tire" class="hidden space-y-4">
-                <div class="flex items-center justify-between">
-                  <span class="text-sm font-medium text-gray-300">Valitse rengaskoko</span>
-                  <span class="text-[11px] text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20">
-                    Siivottu tukkudata (vain henkilö-/pakettiautot)
-                  </span>
+              <!-- Rengashaku -->
+              <div id="panel-tire" class="space-y-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-sm font-medium text-gray-200">Valitse rengaskoko</span>
                 </div>
                 <div class="grid grid-cols-3 gap-3">
                   <div>
                     <label for="tire-width" class="block text-xs text-gray-400 mb-1.5">Leveys</label>
-                    <select id="tire-width" class="w-full px-3 py-3 rounded-xl bg-obsidian border border-slateborder text-white text-sm font-medium focus:border-racing focus:outline-none">
-                      <option value="all">Kaikki</option>
+                    <select id="tire-width" class="w-full px-3 py-3 rounded-xl bg-obsidian border border-slateborder text-white text-sm font-medium focus:border-gold focus:outline-none">
+                      <option value="all" selected>Kaikki</option>
                       <option value="195">195</option>
                       <option value="205">205</option>
                       <option value="215">215</option>
                       <option value="225">225</option>
-                      <option value="235" selected>235</option>
+                      <option value="235">235</option>
                       <option value="245">245</option>
                       <option value="255">255</option>
                     </select>
                   </div>
                   <div>
                     <label for="tire-profile" class="block text-xs text-gray-400 mb-1.5">Profiili</label>
-                    <select id="tire-profile" class="w-full px-3 py-3 rounded-xl bg-obsidian border border-slateborder text-white text-sm font-medium focus:border-racing focus:outline-none">
-                      <option value="all">Kaikki</option>
+                    <select id="tire-profile" class="w-full px-3 py-3 rounded-xl bg-obsidian border border-slateborder text-white text-sm font-medium focus:border-gold focus:outline-none">
+                      <option value="all" selected>Kaikki</option>
                       <option value="35">35</option>
                       <option value="40">40</option>
-                      <option value="45" selected>45</option>
+                      <option value="45">45</option>
                       <option value="50">50</option>
                       <option value="55">55</option>
                       <option value="60">60</option>
@@ -376,11 +317,11 @@
                   </div>
                   <div>
                     <label for="tire-rim" class="block text-xs text-gray-400 mb-1.5">Vanne (")</label>
-                    <select id="tire-rim" class="w-full px-3 py-3 rounded-xl bg-obsidian border border-slateborder text-white text-sm font-medium focus:border-racing focus:outline-none">
-                      <option value="all">Kaikki</option>
+                    <select id="tire-rim" class="w-full px-3 py-3 rounded-xl bg-obsidian border border-slateborder text-white text-sm font-medium focus:border-gold focus:outline-none">
+                      <option value="all" selected>Kaikki</option>
                       <option value="16">16"</option>
                       <option value="17">17"</option>
-                      <option value="18" selected>18"</option>
+                      <option value="18">18"</option>
                       <option value="19">19"</option>
                       <option value="20">20"</option>
                     </select>
@@ -388,48 +329,93 @@
                 </div>
                 <div>
                   <label for="tire-season" class="block text-xs text-gray-400 mb-1.5">Rengastyyppi</label>
-                  <select id="tire-season" class="w-full px-3 py-3 rounded-xl bg-obsidian border border-slateborder text-white text-sm font-medium focus:border-racing focus:outline-none">
-                    <option value="all">Kaikki rengastyypit (Kesä, Kitka, Nasta)</option>
+                  <select id="tire-season" class="w-full px-3 py-3 rounded-xl bg-obsidian border border-slateborder text-white text-sm font-medium focus:border-gold focus:outline-none">
+                    <option value="all">Kaikki rengastyypit</option>
                     <option value="Kesärengas">Kesärenkaat</option>
                     <option value="Kitkarengas">Pohjoismaiset kitkarenkaat</option>
                     <option value="Nastarengas">Nastarenkaat</option>
                   </select>
                 </div>
-                <button onclick="searchByTire()" class="w-full py-3.5 rounded-xl bg-racing hover:bg-racinghover text-white font-semibold text-sm transition">
+                <button onclick="searchByTire()" class="w-full py-3.5 rounded-xl bg-gold hover:bg-goldhover text-obsidian font-semibold text-sm transition">
                   Näytä sopivat renkaat
                 </button>
               </div>
 
-              <!-- VÄLILEHTI 3: Vannehaku -->
+              <!-- Vannehaku -->
               <div id="panel-wheel" class="hidden space-y-4">
-                <span class="block text-sm font-medium text-gray-300">Valitse vanteen mitat</span>
+                <span class="block text-sm font-medium text-gray-200">Valitse vanteen mitat</span>
                 <div class="grid grid-cols-2 gap-3">
                   <div>
                     <label for="wheel-rim" class="block text-xs text-gray-400 mb-1.5">Tuumakoko</label>
-                    <select id="wheel-rim" class="w-full px-3 py-3 rounded-xl bg-obsidian border border-slateborder text-white text-sm font-medium focus:border-racing focus:outline-none">
-                      <option value="all">Kaikki koot</option>
+                    <select id="wheel-rim" class="w-full px-3 py-3 rounded-xl bg-obsidian border border-slateborder text-white text-sm font-medium focus:border-gold focus:outline-none">
+                      <option value="all" selected>Kaikki koot</option>
                       <option value="17">17"</option>
-                      <option value="18" selected>18"</option>
+                      <option value="18">18"</option>
                       <option value="19">19"</option>
                       <option value="20">20"</option>
                     </select>
                   </div>
                   <div>
                     <label for="wheel-pcd" class="block text-xs text-gray-400 mb-1.5">Pulttijako (PCD)</label>
-                    <select id="wheel-pcd" class="w-full px-3 py-3 rounded-xl bg-obsidian border border-slateborder text-white text-sm font-medium focus:border-racing focus:outline-none">
-                      <option value="all">Kaikki pulttijaot</option>
-                      <option value="5x112" selected>5x112 (VAG, MB, uusi BMW)</option>
-                      <option value="5x114.3">5x114.3 (Tesla, Toyota, Kia)</option>
-                      <option value="5x120">5x120 (BMW, VW Transporter)</option>
-                      <option value="5x108">5x108 (Volvo, Ford, Polestar)</option>
+                    <select id="wheel-pcd" class="w-full px-3 py-3 rounded-xl bg-obsidian border border-slateborder text-white text-sm font-medium focus:border-gold focus:outline-none">
+                      <option value="all" selected>Kaikki pulttijaot</option>
+                      <option value="5x112">5x112</option>
+                      <option value="5x114.3">5x114.3</option>
+                      <option value="5x120">5x120</option>
+                      <option value="5x108">5x108</option>
                     </select>
                   </div>
                 </div>
-                <button onclick="searchByWheel()" class="w-full py-3.5 rounded-xl bg-racing hover:bg-racinghover text-white font-semibold text-sm transition mt-2">
+                <button onclick="searchByWheel()" class="w-full py-3.5 rounded-xl bg-gold hover:bg-goldhover text-obsidian font-semibold text-sm transition mt-2">
                   Näytä sopivat vanteet
                 </button>
               </div>
 
+              <!-- Rekisterinumerohaku -->
+              <div id="panel-plate" class="hidden space-y-5">
+                <div class="p-3 rounded-xl bg-obsidian border border-gold/25 text-xs text-gray-300">
+                  <strong class="text-gold">Huomio:</strong> Live-Traficom-rajapinta ei ole vielä kytketty. Alla on vain esimerkkisuodatus esittelyä varten.
+                </div>
+                <div>
+                  <label for="plate-input" class="block text-sm font-medium text-gray-300 mb-2">
+                    Esimerkkirekisterinumero
+                  </label>
+                  <div class="flex flex-col sm:flex-row gap-3">
+                    <div class="flex items-stretch flex-1 rounded-xl overflow-hidden border-2 border-slateborder focus-within:border-gold bg-gray-100">
+                      <div class="w-11 bg-[#14161A] text-gold flex flex-col items-center justify-center py-1.5 select-none border-r border-gold/40">
+                        <span class="text-[11px] font-bold tracking-wider">FIN</span>
+                      </div>
+                      <input id="plate-input" type="text" maxlength="8" placeholder="TES-326" class="w-full px-4 py-3 text-xl font-display font-bold tracking-widest uppercase text-gray-900 placeholder-gray-400 focus:outline-none">
+                    </div>
+                    <button onclick="searchByPlate()" class="px-6 py-3.5 rounded-xl bg-gold hover:bg-goldhover text-obsidian font-semibold text-sm transition shrink-0">
+                      Suodata demo
+                    </button>
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap gap-2">
+                  <button onclick="quickPlate('TES-326')" class="px-3 py-1.5 rounded-lg bg-obsidian hover:bg-[#1E222A] border border-slateborder text-xs text-gray-300 transition">
+                    <strong class="text-gold">TES-326</strong> • 235/45 R18 &amp; 5x114.3
+                  </button>
+                  <button onclick="quickPlate('BMW-330')" class="px-3 py-1.5 rounded-lg bg-obsidian hover:bg-[#1E222A] border border-slateborder text-xs text-gray-300 transition">
+                    <strong class="text-gold">BMW-330</strong> • 5x112 &amp; 225/45 R17
+                  </button>
+                  <button onclick="quickPlate('VAG-205')" class="px-3 py-1.5 rounded-lg bg-obsidian hover:bg-[#1E222A] border border-slateborder text-xs text-gray-300 transition">
+                    <strong class="text-gold">VAG-205</strong> • 205/55 R16
+                  </button>
+                </div>
+
+                <div id="vehicle-result-banner" class="hidden p-4 rounded-xl bg-gold/10 border border-gold/35 text-sm">
+                  <div class="flex items-start justify-between gap-2">
+                    <div>
+                      <span class="text-xs font-semibold uppercase tracking-wider text-gold">Esimerkkiprofiili</span>
+                      <h3 id="vehicle-name" class="font-display font-bold text-white text-base mt-0.5"></h3>
+                      <p id="vehicle-specs" class="text-xs text-gray-300 mt-1"></p>
+                    </div>
+                    <button onclick="resetFilters()" class="text-xs text-gray-300 hover:text-gold underline shrink-0">Tyhjennä</button>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
 
@@ -437,224 +423,201 @@
       </div>
     </section>
 
-    <!-- USEAN TUKUN TUOTELUETTELO + ESITTELYKYTKIN YLLÄPITÄJÄLLE -->
+    <!-- TUOTELUETTELO -->
     <section id="tuotteet" class="py-16 sm:py-24">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <!-- Otsikko & Esittely-kytkin (Multi-Wholesaler Demo) -->
         <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-slateborder">
           <div>
-            <span class="text-xs font-semibold uppercase tracking-widest text-racing">Usean tukun keskitetty valikoima</span>
+            <span class="text-xs font-semibold uppercase tracking-widest text-gold">Valikoima</span>
             <h2 id="catalog-heading" class="font-display text-2xl sm:text-4xl font-bold text-white mt-1.5">
               Suosituimmat renkaat ja vanteet
             </h2>
             <p id="catalog-subtitle" class="text-sm text-gray-400 mt-2 max-w-2xl">
-              Järjestelmä vertailee automaattisesti 4 eri tukun saldot EAN-koodin perusteella ja näyttää asiakkaalle vain nopeimman tai edullisimman vaihtoehdon ilman tuplatuotteita.
+              Usean tukun valikoimat yhdistettynä yhteen selkeään näkymään ilman päällekkäisyyksiä.
             </p>
           </div>
 
-          <!-- Esittelykytkin siskonmiehelle: Näyttää miten tukkulogiikka toimii kulisseissa -->
-          <div class="p-3.5 rounded-2xl bg-slatecard border border-racing/40 flex items-center justify-between gap-4 shrink-0">
-            <div>
-              <div class="text-xs font-bold text-white flex items-center gap-1.5">
-                <span class="w-2 h-2 rounded-full bg-racing"></span>
-                Ylläpitäjän tukku-esikatselu
-              </div>
-              <div class="text-[11px] text-gray-400">Näytä voittava tukku ja kate tuotekorteissa</div>
-            </div>
-            <label class="relative inline-flex items-center cursor-pointer">
-              <input type="checkbox" id="admin-wholesaler-toggle" onchange="renderProducts()" class="sr-only peer" checked>
-              <div class="w-11 h-6 bg-obsidian peer-focus:outline-none rounded-full peer border border-slateborder peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-racing"></div>
-            </label>
+          <!-- Alennuskoodi -->
+          <div class="flex flex-wrap items-center gap-2 p-3.5 rounded-2xl bg-slatecard border border-slateborder shrink-0">
+            <label for="promo-input" class="text-xs font-semibold text-gray-300">Alennuskoodi:</label>
+            <input id="promo-input" type="text" placeholder="Syötä koodi" class="w-28 px-3 py-2 rounded-xl bg-obsidian border border-slateborder text-xs text-white uppercase focus:border-gold focus:outline-none">
+            <button onclick="applyPromoCode()" class="px-3.5 py-2 rounded-xl bg-gold hover:bg-goldhover text-obsidian text-xs font-semibold transition">
+              Käytä
+            </button>
+            <span id="promo-status" class="text-xs text-gray-400"></span>
           </div>
         </div>
 
-        <!-- Kategoriasuodattimet & Tulosten määrä -->
+        <!-- KATEGORIAT & LAJITTELU -->
         <div class="flex flex-wrap items-center justify-between gap-4 my-6">
           <div class="flex flex-wrap items-center gap-2">
-            <button onclick="filterCatalog('all')" data-filter="all" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white text-obsidian transition">
+            <button onclick="filterCatalog('all')" data-filter="all" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-gold text-obsidian transition">
               Kaikki tuotteet
             </button>
-            <button onclick="filterCatalog('tire')" data-filter="tire" class="filter-btn px-4 py-2 rounded-xl text-sm font-medium bg-slatecard text-gray-300 hover:text-white border border-slateborder transition">
+            <button onclick="filterCatalog('tire')" data-filter="tire" class="filter-btn px-4 py-2 rounded-xl text-sm font-medium bg-slatecard text-gray-300 hover:text-gold border border-slateborder transition">
               Renkaat
             </button>
-            <button onclick="filterCatalog('wheel')" data-filter="wheel" class="filter-btn px-4 py-2 rounded-xl text-sm font-medium bg-slatecard text-gray-300 hover:text-white border border-slateborder transition">
+            <button onclick="filterCatalog('wheel')" data-filter="wheel" class="filter-btn px-4 py-2 rounded-xl text-sm font-medium bg-slatecard text-gray-300 hover:text-gold border border-slateborder transition">
               Kevytmetallivanteet
             </button>
-            <button onclick="filterCatalog('kerava')" data-filter="kerava" class="filter-btn px-4 py-2 rounded-xl text-sm font-medium bg-slatecard text-emerald-400 hover:bg-emerald-500/10 border border-slateborder transition">
-              ⚡ Heti Keravan hyllyssä
+            <button onclick="filterCatalog('kerava')" data-filter="kerava" class="filter-btn px-4 py-2 rounded-xl text-sm font-medium bg-slatecard text-gold hover:bg-gold/10 border border-slateborder transition">
+              Heti Keravan hyllyssä
             </button>
           </div>
 
-          <div class="flex items-center gap-3 text-xs text-gray-400">
-            <span id="results-count">Näytetään 8 tuotetta</span>
-            <button id="reset-filter-btn" onclick="resetFilters()" class="hidden text-racing hover:underline font-medium">
+          <div class="flex flex-wrap items-center gap-3 text-xs text-gray-400">
+            <label for="sort-select" class="sr-only">Järjestä tuotteet</label>
+            <select id="sort-select" onchange="changeSort(this.value)" class="px-3 py-2 rounded-xl bg-slatecard border border-slateborder text-xs font-medium text-white focus:border-gold focus:outline-none">
+              <option value="price-asc" selected>Järjestä: Halvin ensin</option>
+              <option value="recommended">Järjestä: Suositus (hinta–laatusuhde)</option>
+              <option value="price-desc">Järjestä: Kallein ensin</option>
+            </select>
+            <span id="results-count">Näytetään 10 tuotetta</span>
+            <button id="reset-filter-btn" onclick="resetFilters()" class="hidden text-gold hover:underline font-medium">
               Nollaa rajaukset
             </button>
           </div>
         </div>
 
-        <!-- Tuoteruudukko -->
-        <div id="product-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          <!-- Tuotekortit renderöidään dynaamisesti JavaScriptillä -->
-        </div>
-
+        <div id="product-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
       </div>
     </section>
 
-    <!-- SEO-LASKEUTUMISSIVUJEN ESITTELY (Miten Google-liikenne kerätään) -->
-    <section id="seo-suositut" class="py-14 bg-slatecard/50 border-y border-slateborder">
+    <!-- SEO-LASKEUTUMISSIVUT -->
+    <section id="seo-suositut" class="py-14 bg-slatecard/60 border-y border-slateborder">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
-          <div>
-            <span class="text-xs font-semibold uppercase tracking-widest text-emerald-400">Hakukoneoptimointi (SEO-arkkitehtuuri)</span>
-            <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">
-              Suosituimmat rengaskoot ja automallit
-            </h2>
-            <p class="text-sm text-gray-400 mt-1">
-              Uudella sivustolla jokaiselle suositulle koolle ja automallille luodaan puhdas, Googlen indeksoima osoite ilman roskaparametreja.
-            </p>
-          </div>
+        <div class="mb-8">
+          <span class="text-xs font-semibold uppercase tracking-widest text-gold">Hakukoneoptimointi</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">
+            Puhtaat koko- ja pulttijakosivut
+          </h2>
+          <p class="text-sm text-gray-400 mt-1">
+            Selkeät URL-polut korvaavat suodatinroskan ja parantavat hakutulosten relevanssia.
+          </p>
         </div>
 
         <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
-          <button onclick="applySeoPreset('205/55 R16', '/renkaat/205-55-r16', {width:'205', profile:'55', rim:'16'})" class="group p-4 rounded-xl bg-obsidian hover:bg-[#141922] border border-slateborder hover:border-racing/50 text-left transition flex items-center justify-between">
+          <button onclick="applySeoPreset('Renkaat 205/55 R16', '/renkaat/205-55-r16', {width:'205', rim:'16'})" class="group p-4 rounded-xl bg-obsidian hover:bg-[#16191F] border border-slateborder hover:border-gold/60 text-left transition flex items-center justify-between">
             <div>
-              <div class="text-sm font-semibold text-white group-hover:text-racing transition">Renkaat 205/55 R16</div>
+              <div class="text-sm font-semibold text-white group-hover:text-gold transition">Renkaat 205/55 R16</div>
               <code class="text-[11px] text-gray-500">undergroundmotorsport.net/renkaat/205-55-r16</code>
             </div>
-            <span class="text-gray-500 group-hover:text-racing transition">→</span>
+            <span class="text-gold">→</span>
           </button>
 
-          <button onclick="applySeoPreset('235/45 R18 (Tesla / Passat)', '/renkaat/235-45-r18', {width:'235', profile:'45', rim:'18'})" class="group p-4 rounded-xl bg-obsidian hover:bg-[#141922] border border-slateborder hover:border-racing/50 text-left transition flex items-center justify-between">
+          <button onclick="applySeoPreset('Renkaat 235/45 R18', '/renkaat/235-45-r18', {width:'235', rim:'18'})" class="group p-4 rounded-xl bg-obsidian hover:bg-[#16191F] border border-slateborder hover:border-gold/60 text-left transition flex items-center justify-between">
             <div>
-              <div class="text-sm font-semibold text-white group-hover:text-racing transition">Renkaat 235/45 R18</div>
+              <div class="text-sm font-semibold text-white group-hover:text-gold transition">Renkaat 235/45 R18</div>
               <code class="text-[11px] text-gray-500">undergroundmotorsport.net/renkaat/235-45-r18</code>
             </div>
-            <span class="text-gray-500 group-hover:text-racing transition">→</span>
+            <span class="text-gold">→</span>
           </button>
 
-          <button onclick="applySeoPreset('225/45 R17', '/renkaat/225-45-r17', {width:'225', profile:'45', rim:'17'})" class="group p-4 rounded-xl bg-obsidian hover:bg-[#141922] border border-slateborder hover:border-racing/50 text-left transition flex items-center justify-between">
+          <button onclick="applySeoPreset('Renkaat 225/45 R17', '/renkaat/225-45-r17', {width:'225', rim:'17'})" class="group p-4 rounded-xl bg-obsidian hover:bg-[#16191F] border border-slateborder hover:border-gold/60 text-left transition flex items-center justify-between">
             <div>
-              <div class="text-sm font-semibold text-white group-hover:text-racing transition">Renkaat 225/45 R17</div>
+              <div class="text-sm font-semibold text-white group-hover:text-gold transition">Renkaat 225/45 R17</div>
               <code class="text-[11px] text-gray-500">undergroundmotorsport.net/renkaat/225-45-r17</code>
             </div>
-            <span class="text-gray-500 group-hover:text-racing transition">→</span>
+            <span class="text-gold">→</span>
           </button>
 
-          <button onclick="applySeoPreset('Vanteet 5x112 (Audi, VW, MB, BMW)', '/vanteet/5x112', {pcd:'5x112'})" class="group p-4 rounded-xl bg-obsidian hover:bg-[#141922] border border-slateborder hover:border-racing/50 text-left transition flex items-center justify-between">
+          <button onclick="applySeoPreset('Vanteet 5x112', '/vanteet/5x112', {pcd:'5x112'})" class="group p-4 rounded-xl bg-obsidian hover:bg-[#16191F] border border-slateborder hover:border-gold/60 text-left transition flex items-center justify-between">
             <div>
-              <div class="text-sm font-semibold text-white group-hover:text-racing transition">Kevytmetallivanteet 5x112</div>
+              <div class="text-sm font-semibold text-white group-hover:text-gold transition">Kevytmetallivanteet 5x112</div>
               <code class="text-[11px] text-gray-500">undergroundmotorsport.net/vanteet/5x112</code>
             </div>
-            <span class="text-gray-500 group-hover:text-racing transition">→</span>
+            <span class="text-gold">→</span>
           </button>
 
-          <button onclick="applySeoPreset('Vanteet Tesla Model 3 & Model Y', '/vanteet/tesla-model-3', {pcd:'5x114.3'})" class="group p-4 rounded-xl bg-obsidian hover:bg-[#141922] border border-slateborder hover:border-racing/50 text-left transition flex items-center justify-between">
+          <button onclick="applySeoPreset('Vanteet 5x114.3', '/vanteet/5x114-3', {pcd:'5x114.3'})" class="group p-4 rounded-xl bg-obsidian hover:bg-[#16191F] border border-slateborder hover:border-gold/60 text-left transition flex items-center justify-between">
             <div>
-              <div class="text-sm font-semibold text-white group-hover:text-racing transition">Vanteet Tesla Model 3 / Y</div>
-              <code class="text-[11px] text-gray-500">undergroundmotorsport.net/vanteet/tesla-model-3</code>
+              <div class="text-sm font-semibold text-white group-hover:text-gold transition">Kevytmetallivanteet 5x114.3</div>
+              <code class="text-[11px] text-gray-500">undergroundmotorsport.net/vanteet/5x114-3</code>
             </div>
-            <span class="text-gray-500 group-hover:text-racing transition">→</span>
+            <span class="text-gold">→</span>
           </button>
 
-          <button onclick="applySeoPreset('Vanteet Volvo & Polestar (5x108)', '/vanteet/5x108', {pcd:'5x108'})" class="group p-4 rounded-xl bg-obsidian hover:bg-[#141922] border border-slateborder hover:border-racing/50 text-left transition flex items-center justify-between">
+          <button onclick="applySeoPreset('Vanteet 5x108', '/vanteet/5x108', {pcd:'5x108'})" class="group p-4 rounded-xl bg-obsidian hover:bg-[#16191F] border border-slateborder hover:border-gold/60 text-left transition flex items-center justify-between">
             <div>
-              <div class="text-sm font-semibold text-white group-hover:text-racing transition">Vanteet 5x108 (Volvo / Polestar)</div>
+              <div class="text-sm font-semibold text-white group-hover:text-gold transition">Kevytmetallivanteet 5x108</div>
               <code class="text-[11px] text-gray-500">undergroundmotorsport.net/vanteet/5x108</code>
             </div>
-            <span class="text-gray-500 group-hover:text-racing transition">→</span>
+            <span class="text-gold">→</span>
           </button>
         </div>
       </div>
     </section>
 
-    <!-- ASENNUSPALVELUT & HINNASTO (Paikallinen SEO: Kerava, Tuusula, Järvenpää, Vantaa) -->
+    <!-- PALVELUT & HINNASTO -->
     <section id="palvelut" class="py-16 sm:py-24">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-3xl mb-12">
-          <span class="text-xs font-semibold uppercase tracking-widest text-racing">Täyden palvelun halli • Haapaniitynkatu 6, Kerava</span>
+          <span class="text-xs font-semibold uppercase tracking-widest text-gold">Asennushalli Keravalla • Toimitus koko Suomeen</span>
           <h2 class="font-display text-2xl sm:text-4xl font-bold text-white mt-1.5">
-            Rengastyöt, vanneoikaisut ja kausisäilytys Keravalla
+            Rengastyöt, vanneoikaisut ja kausisäilytys
           </h2>
           <p class="text-sm sm:text-base text-gray-400 mt-2">
-            Toimipisteemme sijaitsee Keravalla, aivan lähietäisyydellä esimerkiksi Tuusulasta, Järvenpäästä, Sipoosta ja Vantaalta tuleville asiakkaille. Koko Suomen asiakkaita palvelee verkkokauppamme nopeilla kotiin- ja noutopistetoimituksilla.
+            Hallimme sijaitsee Keravalla (Haapaniitynkatu 6), jonne on helppo tulla myös lähikunnista. Verkkokaupasta toimitamme tuotteet kaikkialle Suomeen.
           </p>
         </div>
 
         <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-          <!-- Palvelukortti 1 -->
           <article class="p-6 rounded-2xl bg-slatecard border border-slateborder flex flex-col justify-between">
             <div>
-              <div class="w-11 h-11 rounded-xl bg-racing/15 text-racing flex items-center justify-center mb-4">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-              </div>
               <h3 class="font-display text-xl font-bold text-white">Renkaiden allelaitto</h3>
-              <p class="text-xs text-gray-400 mt-1 mb-5">Sisältää ilmanpaineiden tarkistuksen ja momenttiin kiristyksen.</p>
+              <p class="text-xs text-gray-400 mt-1 mb-5">Paineiden tarkistus ja momenttiin kiristys.</p>
               <ul class="space-y-2.5 text-sm border-t border-slateborder pt-4">
-                <li class="flex justify-between text-gray-300"><span>Henkilöauto</span><strong class="text-white">30 €</strong></li>
-                <li class="flex justify-between text-gray-300"><span>Maasturi / SUV</span><strong class="text-white">35 €</strong></li>
-                <li class="flex justify-between text-gray-300"><span>Pakettiauto</span><strong class="text-white">40 €</strong></li>
+                <li class="flex justify-between text-gray-300"><span>Henkilöauto</span><strong class="text-gold">30 €</strong></li>
+                <li class="flex justify-between text-gray-300"><span>Maasturi / SUV</span><strong class="text-gold">35 €</strong></li>
+                <li class="flex justify-between text-gray-300"><span>Pakettiauto</span><strong class="text-gold">40 €</strong></li>
               </ul>
             </div>
-            <button onclick="openBookingModal('Renkaiden allelaitto (alk. 30 €)')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-obsidian hover:bg-racing text-white border border-slateborder hover:border-racing text-sm font-semibold transition">
+            <button onclick="openBookingModal('Renkaiden allelaitto (alk. 30 €)')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-obsidian hover:bg-gold text-white hover:text-obsidian border border-gold/30 text-sm font-semibold transition">
               Varaa allelaitto
             </button>
           </article>
 
-          <!-- Palvelukortti 2 -->
           <article class="p-6 rounded-2xl bg-slatecard border border-slateborder flex flex-col justify-between">
             <div>
-              <div class="w-11 h-11 rounded-xl bg-racing/15 text-racing flex items-center justify-center mb-4">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-              </div>
-              <h3 class="font-display text-xl font-bold text-white">Rengastyöt & tasapainotus</h3>
-              <p class="text-xs text-gray-400 mt-1 mb-5">Vanteelle asennus, tasapainotus ja allelaitto nykyaikaisilla koneilla.</p>
+              <h3 class="font-display text-xl font-bold text-white">Rengastyöt &amp; tasapainotus</h3>
+              <p class="text-xs text-gray-400 mt-1 mb-5">Asennus vanteelle, tasapainotus ja allelaitto.</p>
               <ul class="space-y-2.5 text-sm border-t border-slateborder pt-4">
-                <li class="flex justify-between text-gray-300"><span>14–16" sarja</span><strong class="text-white">alk. 80 €</strong></li>
-                <li class="flex justify-between text-gray-300"><span>17–18" sarja</span><strong class="text-white">alk. 90 €</strong></li>
-                <li class="flex justify-between text-gray-300"><span>19–21" sarja</span><strong class="text-white">alk. 100 €</strong></li>
+                <li class="flex justify-between text-gray-300"><span>14–16" sarja</span><strong class="text-gold">alk. 80 €</strong></li>
+                <li class="flex justify-between text-gray-300"><span>17–18" sarja</span><strong class="text-gold">alk. 90 €</strong></li>
+                <li class="flex justify-between text-gray-300"><span>19–21" sarja</span><strong class="text-gold">alk. 100 €</strong></li>
               </ul>
             </div>
-            <button onclick="openBookingModal('Rengastyöt & tasapainotus (alk. 80 €)')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-obsidian hover:bg-racing text-white border border-slateborder hover:border-racing text-sm font-semibold transition">
+            <button onclick="openBookingModal('Rengastyöt & tasapainotus (alk. 80 €)')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-obsidian hover:bg-gold text-white hover:text-obsidian border border-gold/30 text-sm font-semibold transition">
               Varaa rengastyö
             </button>
           </article>
 
-          <!-- Palvelukortti 3 -->
           <article class="p-6 rounded-2xl bg-slatecard border border-slateborder flex flex-col justify-between">
             <div>
-              <div class="w-11 h-11 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-4">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
-              </div>
-              <h3 class="font-display text-xl font-bold text-white">Kausisäilytys (Rengashotelli)</h3>
-              <p class="text-xs text-gray-400 mt-1 mb-5">Vaivaton kausivaihto vakuutetussa ja lämpimässä hallissa.</p>
+              <h3 class="font-display text-xl font-bold text-white">Kausisäilytys</h3>
+              <p class="text-xs text-gray-400 mt-1 mb-5">Rengashotelli Keravan hallissa.</p>
               <ul class="space-y-2.5 text-sm border-t border-slateborder pt-4">
-                <li class="flex justify-between text-gray-300"><span>Säilytys + allelaitto</span><strong class="text-white">alk. 80 €</strong></li>
-                <li class="flex justify-between text-gray-300"><span>Renkaiden pesu</span><strong class="text-emerald-400">Sisältyy</strong></li>
-                <li class="flex justify-between text-gray-300"><span>Kuntotarkastus</span><strong class="text-emerald-400">Sisältyy</strong></li>
+                <li class="flex justify-between text-gray-300"><span>Säilytys + allelaitto</span><strong class="text-gold">alk. 80 €</strong></li>
+                <li class="flex justify-between text-gray-300"><span>Pesu</span><strong class="text-white">Sisältyy</strong></li>
+                <li class="flex justify-between text-gray-300"><span>Kuntotarkastus</span><strong class="text-white">Sisältyy</strong></li>
               </ul>
             </div>
-            <button onclick="openBookingModal('Kausisäilytys & allelaitto (alk. 80 €)')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-obsidian hover:bg-racing text-white border border-slateborder hover:border-racing text-sm font-semibold transition">
-              Varaa hotellipaikka
+            <button onclick="openBookingModal('Kausisäilytys & allelaitto (alk. 80 €)')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-obsidian hover:bg-gold text-white hover:text-obsidian border border-gold/30 text-sm font-semibold transition">
+              Varaa paikka
             </button>
           </article>
 
-          <!-- Palvelukortti 4 -->
           <article class="p-6 rounded-2xl bg-slatecard border border-slateborder flex flex-col justify-between">
             <div>
-              <div class="w-11 h-11 rounded-xl bg-racing/15 text-racing flex items-center justify-center mb-4">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-              </div>
-              <h3 class="font-display text-xl font-bold text-white">Vanneoikaisu & Tuning</h3>
-              <p class="text-xs text-gray-400 mt-1 mb-5">Kierojen alumiinivanteiden oikaisut, autokohtaiset osat ja teippaukset.</p>
+              <h3 class="font-display text-xl font-bold text-white">Vanneoikaisu &amp; Tuning</h3>
+              <p class="text-xs text-gray-400 mt-1 mb-5">Oikaisut, teippaukset ja autokohtaiset osat.</p>
               <ul class="space-y-2.5 text-sm border-t border-slateborder pt-4">
-                <li class="flex justify-between text-gray-300"><span>Vanneoikaisu</span><strong class="text-white">alk. 40 €/kpl</strong></li>
-                <li class="flex justify-between text-gray-300"><span>Chrome Delete</span><strong class="text-white">Pyydä tarjous</strong></li>
-                <li class="flex justify-between text-gray-300"><span>Spoilerit & korisarjat</span><strong class="text-white">Tilauksesta</strong></li>
+                <li class="flex justify-between text-gray-300"><span>Vanneoikaisu</span><strong class="text-gold">alk. 40 €/kpl</strong></li>
+                <li class="flex justify-between text-gray-300"><span>Chrome Delete</span><strong class="text-white">Tarjous</strong></li>
+                <li class="flex justify-between text-gray-300"><span>Korinosat</span><strong class="text-white">Tilauksesta</strong></li>
               </ul>
             </div>
-            <button onclick="openBookingModal('Vanneoikaisu / Chrome Delete -tarjous')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-obsidian hover:bg-racing text-white border border-slateborder hover:border-racing text-sm font-semibold transition">
+            <button onclick="openBookingModal('Vanneoikaisu / Chrome Delete -tarjous')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-obsidian hover:bg-gold text-white hover:text-obsidian border border-gold/30 text-sm font-semibold transition">
               Kysy tarjous
             </button>
           </article>
@@ -663,117 +626,130 @@
     </section>
   </main>
 
-  <!-- FOOTER & PAIKALLISET YHTEYSTIEDOT -->
-  <footer id="yhteystiedot" class="bg-[#080A0C] border-t border-slateborder pt-14 pb-10 text-sm text-gray-400">
+  <!-- FOOTER -->
+  <footer id="yhteystiedot" class="bg-[#050507] border-t border-slateborder pt-14 pb-10 text-sm text-gray-400">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slateborder">
-        
         <div class="space-y-4">
           <div class="flex items-center gap-3">
-            <div class="w-9 h-9 rounded-lg bg-racing flex items-center justify-center font-display font-bold text-white text-base">
+            <div class="w-9 h-9 rounded-lg bg-gold flex items-center justify-center font-display font-bold text-obsidian text-base">
               UGM
             </div>
             <span class="font-display font-bold text-lg text-white">UNDERGROUND MOTORSPORT</span>
           </div>
           <p class="text-xs leading-relaxed text-gray-400">
-            Renkaiden, kevytmetallivanteiden ja autokohtaisten tuning-osien erikoisliike sekä täyden palvelun rengashalli Keravalla jo vuodesta 2004.
+            Renkaat, kevytmetallivanteet ja asennuspalvelut Keravalla vuodesta 2004.
           </p>
           <p class="text-xs text-gray-500">Y-tunnus: 1891467-9</p>
         </div>
 
         <div>
-          <h3 class="font-display font-bold text-white uppercase tracking-wider text-xs mb-4">Yhteystiedot & Halli</h3>
+          <h3 class="font-display font-bold text-gold uppercase tracking-wider text-xs mb-4">Yhteystiedot</h3>
           <ul class="space-y-2.5 text-xs">
             <li class="text-gray-300 font-medium">Underground Motorsport</li>
             <li>Haapaniitynkatu 6, 04230 Kerava</li>
-            <li>Puhelin: <a href="tel:+358456307514" class="text-white hover:text-racing">045 630 7514</a></li>
-            <li>Sähköposti: <a href="mailto:info@undergroundmotorsport.net" class="text-white hover:text-racing">info@undergroundmotorsport.net</a></li>
-            <li class="pt-1">
-              <a href="https://maps.google.com/?q=Haapaniitynkatu+6,+04230+Kerava" target="_blank" rel="noopener" class="inline-flex items-center gap-1 text-racing hover:underline font-medium">
-                Avaa reittiohjeet Google Mapsissa ↗
-              </a>
-            </li>
+            <li>Puhelin: <a href="tel:+358456307514" class="text-white hover:text-gold">045 630 7514</a></li>
+            <li>Sähköposti: <a href="mailto:info@undergroundmotorsport.net" class="text-white hover:text-gold">info@undergroundmotorsport.net</a></li>
           </ul>
         </div>
 
         <div>
-          <h3 class="font-display font-bold text-white uppercase tracking-wider text-xs mb-4">Aukioloajat</h3>
+          <h3 class="font-display font-bold text-gold uppercase tracking-wider text-xs mb-4">Aukioloajat</h3>
           <ul class="space-y-2 text-xs">
-            <li class="flex justify-between"><span>Maanantai – Perjantai</span><strong class="text-white">09:00 – 17:00</strong></li>
-            <li class="flex justify-between"><span>Lauantai</span><span class="text-gray-500">Sesonkina sopimuksen mukaan</span></li>
+            <li class="flex justify-between"><span>Ma–Pe</span><strong class="text-white">09:00 – 17:00</strong></li>
+            <li class="flex justify-between"><span>Lauantai</span><span class="text-gray-500">Sopimuksen mukaan</span></li>
             <li class="flex justify-between"><span>Sunnuntai</span><span class="text-gray-500">Suljettu</span></li>
           </ul>
-          <div class="mt-4 p-3 rounded-xl bg-slatecard border border-slateborder text-[11px] text-gray-300">
-            Verkkokauppa palvelee 24/7 – Klarna-, kortti- ja verkkopankkimaksut.
-          </div>
         </div>
 
         <div>
-          <h3 class="font-display font-bold text-white uppercase tracking-wider text-xs mb-4">Palvelualue</h3>
+          <h3 class="font-display font-bold text-gold uppercase tracking-wider text-xs mb-4">Toiminta-alue</h3>
           <p class="text-xs leading-relaxed text-gray-400">
-            Toimitamme renkaat ja vanteet kaikkialle Suomeen Matkahuollolla ja Postilla. Asennushallimme sijaitsee keskeisellä paikalla Keravalla lähellä Lahdenväylää (E75) palvellen myös Tuusulan, Järvenpään, Sipoon ja Vantaan autoilijoita.
+            Asennushalli sijaitsee Keravalla (yksi toimipiste). Verkkokauppa palvelee asiakkaita koko Suomessa.
           </p>
         </div>
-
       </div>
 
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
         <p>© 2026 Underground Motorsport. Kaikki oikeudet pidätetään.</p>
-        <p class="text-gray-400">Esittelyprototyyppi • Nopea staattinen arkkitehtuuri + Schema.org SEO</p>
+        <p class="text-gray-400">Prototyyppi</p>
       </div>
     </div>
   </footer>
 
-  <!-- OSTOSKORI-SIVUPANEELI (Slide-Over Cart Drawer) -->
-  <div id="cart-overlay" onclick="toggleCart()" class="fixed inset-0 bg-black/70 backdrop-blur-xs z-50 hidden"></div>
-  <aside id="cart-drawer" aria-label="Ostoskori" class="fixed top-0 right-0 h-full w-full max-w-md bg-slatecard border-l border-slateborder z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
+  <!-- KIRJAUTUMISMODAALI -->
+  <div id="auth-modal" class="fixed inset-0 bg-black/80 z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-slatecard border border-gold/35 rounded-2xl max-w-md w-full p-6 shadow-2xl">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="font-display font-bold text-xl text-white">Kirjaudu sisään</h3>
+        <button onclick="closeAuthModal()" class="p-1.5 rounded-lg text-gray-400 hover:text-gold">✕</button>
+      </div>
+      <p class="text-xs text-gray-400 mb-4">
+        Kirjaudu omilla tunnuksillasi nähdäksesi asiakaskohtaiset hinnat.
+      </p>
+      <form onsubmit="submitLogin(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs text-gray-400 mb-1">Sähköpostiosoite</label>
+          <input id="login-email" type="email" required placeholder="nimi@esimerkki.fi" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-slateborder text-sm text-white focus:border-gold focus:outline-none">
+        </div>
+        <div>
+          <label class="block text-xs text-gray-400 mb-1">Salasana</label>
+          <input type="password" required placeholder="••••••••" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-slateborder text-sm text-white focus:border-gold focus:outline-none">
+        </div>
+        <button type="submit" class="w-full py-3 rounded-xl bg-gold hover:bg-goldhover text-obsidian font-semibold text-sm transition">
+          Kirjaudu sisään
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- OSTOSKORI -->
+  <div id="cart-overlay" onclick="toggleCart()" class="fixed inset-0 bg-black/75 z-50 hidden"></div>
+  <aside id="cart-drawer" aria-label="Ostoskori" class="fixed top-0 right-0 h-full w-full max-w-md bg-slatecard border-l border-gold/30 z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
     <div class="p-5 border-b border-slateborder flex items-center justify-between">
       <h3 class="font-display font-bold text-lg text-white">Ostoskori</h3>
-      <button onclick="toggleCart()" class="p-2 rounded-lg text-gray-400 hover:text-white hover:bg-obsidian">✕</button>
+      <button onclick="toggleCart()" class="p-2 rounded-lg text-gray-400 hover:text-gold hover:bg-obsidian">✕</button>
     </div>
-
-    <div id="cart-items" class="flex-1 overflow-y-auto p-5 space-y-4">
-      <!-- Ostoskorin rivit -->
-    </div>
-
+    <div id="cart-items" class="flex-1 overflow-y-auto p-5 space-y-4"></div>
     <div class="p-5 border-t border-slateborder bg-obsidian space-y-4">
-      <!-- Toimitustavan valinta -->
       <div>
         <label class="block text-xs font-medium text-gray-400 mb-1.5">Toimitustapa</label>
         <select id="delivery-method" onchange="updateCartUI()" class="w-full px-3 py-2.5 rounded-xl bg-slatecard border border-slateborder text-xs text-white focus:outline-none">
           <option value="0">Nouto / Asennus Keravan hallilla (0,00 €)</option>
-          <option value="29">Kotiinkuljetus Suomeen 1–3 arkipäivää (29,00 €)</option>
+          <option value="29">Toimitus koko Suomeen (29,00 €)</option>
         </select>
       </div>
-
       <div class="space-y-1.5 text-sm">
+        <div id="cart-discount-row" class="hidden flex justify-between text-xs text-gold">
+          <span>Alennus</span>
+          <span id="cart-discount-amount">-0,00 €</span>
+        </div>
         <div class="flex justify-between text-gray-400">
           <span>Toimituskulut</span>
           <span id="cart-shipping">0,00 €</span>
         </div>
         <div class="flex justify-between text-base font-bold text-white pt-1 border-t border-slateborder">
           <span>Yhteensä (sis. ALV 25,5%)</span>
-          <span id="cart-total">0,00 €</span>
+          <span id="cart-total" class="text-gold">0,00 €</span>
         </div>
       </div>
-
-      <button onclick="checkoutDemo()" class="w-full py-3.5 rounded-xl bg-racing hover:bg-racinghover text-white font-semibold text-sm transition shadow-lg shadow-racing/25">
+      <button onclick="checkoutDemo()" class="w-full py-3.5 rounded-xl bg-gold hover:bg-goldhover text-obsidian font-semibold text-sm transition">
         Siirry kassalle (Demo)
       </button>
     </div>
   </aside>
 
   <!-- AJANVARAUSMODAALI -->
-  <div id="booking-modal" class="fixed inset-0 bg-black/75 backdrop-blur-xs z-50 hidden flex items-center justify-center p-4">
-    <div class="bg-slatecard border border-slateborder rounded-2xl max-w-md w-full p-6 shadow-2xl">
+  <div id="booking-modal" class="fixed inset-0 bg-black/80 z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-slatecard border border-gold/35 rounded-2xl max-w-md w-full p-6 shadow-2xl">
       <div class="flex items-center justify-between mb-4">
         <h3 class="font-display font-bold text-xl text-white">Varaa aika Keravalle</h3>
-        <button onclick="closeBookingModal()" class="p-1.5 rounded-lg text-gray-400 hover:text-white">✕</button>
+        <button onclick="closeBookingModal()" class="p-1.5 rounded-lg text-gray-400 hover:text-gold">✕</button>
       </div>
       <form onsubmit="submitBooking(event)" class="space-y-4">
         <div>
           <label class="block text-xs text-gray-400 mb-1">Palvelu</label>
-          <input id="booking-service" type="text" readonly class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-slateborder text-sm text-racing font-semibold">
+          <input id="booking-service" type="text" readonly class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-slateborder text-sm text-gold font-semibold">
         </div>
         <div class="grid grid-cols-2 gap-3">
           <div>
@@ -789,226 +765,197 @@
           <label class="block text-xs text-gray-400 mb-1">Nimi ja puhelinnumero</label>
           <input type="text" required placeholder="Matti Meikäläinen, 040 123 4567" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-slateborder text-sm text-white">
         </div>
-        <button type="submit" class="w-full py-3 rounded-xl bg-racing hover:bg-racinghover text-white font-semibold text-sm transition">
+        <button type="submit" class="w-full py-3 rounded-xl bg-gold hover:bg-goldhover text-obsidian font-semibold text-sm transition">
           Lähetä ajanvarauspyyntö
         </button>
       </form>
     </div>
   </div>
 
-  <!-- ILMOITUS-TOAST (Ilman alert()-ikkunoita) -->
-  <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 max-w-sm bg-slatecard border border-racing/60 text-white px-4 py-3.5 rounded-xl shadow-2xl flex items-center gap-3 text-sm">
-    <span class="w-2.5 h-2.5 rounded-full bg-racing shrink-0"></span>
+  <!-- TOAST -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 max-w-sm bg-slatecard border border-gold/60 text-white px-4 py-3.5 rounded-xl shadow-2xl flex items-center gap-3 text-sm">
+    <span class="w-2.5 h-2.5 rounded-full bg-gold shrink-0"></span>
     <span id="toast-msg">Ilmoitus</span>
   </div>
 
   <script>
-    // =========================================================================
-    // 1. TUOTEDATA (Simuloi usean tukun yhdistettyä ja EAN-siivottua tietokantaa)
-    // =========================================================================
-    const PRODUCTS = [
+    // 4 esimerkkisyötettä (raakadata suodatetaan ja yhdistetään EAN-koodilla)
+    const WHOLESALER_FEEDS = [
       {
-        id: 'ugm-1',
-        type: 'tire',
-        brand: 'Michelin',
-        model: 'Pilot Sport 5',
-        sizeLabel: '235/45 ZR18 (98Y) XL',
-        width: '235',
-        profile: '45',
-        rim: '18',
-        season: 'Kesärengas',
-        pricePerUnit: 169,
-        delivery: '1–2 arkipäivää',
-        inKerava: true,
-        wholesalerWin: 'Tukku 1 (Suomi) • EAN-vertailun halvin (+21% kate)',
-        euLabels: 'Polttoaine: C • Märkäpito: A • Melu: 72 dB',
-        cars: ['TES-326', 'BMW-330']
+        wholesalerName: 'Tukku 1',
+        items: [
+          { ean: '6419440421810', type: 'tire', brand: 'Nokian Tyres', model: 'Hakkapeliitta R5 EV', sizeLabel: '235/45 R18 98T XL', width: '235', profile: '45', rim: '18', season: 'Kitkarengas', wholesalePrice: 179.00, stock: 16, delivery: '1–2 arkipäivää', inKerava: true, rating: 4.9, valueScore: 88, euLabels: 'Jääpito: Hyväksytty • Melu: 69 dB', cars: ['TES-326', 'BMW-330'] },
+          { ean: '6419440123456', type: 'wheel', brand: 'Barzetta', model: 'Capitano Black Polished', sizeLabel: '8.0x18" • 5x112 • ET42', rim: '18', pcd: '5x112', wholesalePrice: 124.00, stock: 24, delivery: '1–2 arkipäivää', inKerava: true, rating: 4.5, valueScore: 91, euLabels: 'Kantavuus 750 kg • Suora sovite', cars: ['BMW-330', 'VAG-205'] },
+          { ean: '9990001112223', type: 'tire', brand: 'BKT Agri', model: 'Agrimax Traktorinrengas', sizeLabel: '540/65 R28', width: '540', profile: '65', rim: '28', season: 'Työkone', wholesalePrice: 690.00, stock: 4, delivery: '3–5 arkipäivää', inKerava: false, rating: 4.0, valueScore: 50, euLabels: 'Maatalouskone', cars: [] }
+        ]
       },
       {
-        id: 'ugm-2',
-        type: 'tire',
-        brand: 'Nokian Tyres',
-        model: 'Hakkapeliitta R5 EV',
-        sizeLabel: '235/45 R18 98T XL SilentDrive',
-        width: '235',
-        profile: '45',
-        rim: '18',
-        season: 'Kitkarengas',
-        pricePerUnit: 215,
-        delivery: 'Heti Keravan hyllyssä',
-        inKerava: true,
-        wholesalerWin: 'Oma varasto Kerava • 12 kpl hyllyssä (+24% kate)',
-        euLabels: 'Jääpito: Hyväksytty • Melu: 69 dB',
-        cars: ['TES-326', 'BMW-330']
+        wholesalerName: 'Tukku 2',
+        items: [
+          { ean: '3528706149210', type: 'tire', brand: 'Michelin', model: 'Pilot Sport 5', sizeLabel: '235/45 ZR18 (98Y) XL', width: '235', profile: '45', rim: '18', season: 'Kesärengas', wholesalePrice: 141.00, stock: 12, delivery: '1–2 arkipäivää', inKerava: true, rating: 4.8, valueScore: 86, euLabels: 'Polttoaine: C • Märkäpito: A • Melu: 72 dB', cars: ['TES-326', 'BMW-330'] },
+          { ean: '4019238098761', type: 'tire', brand: 'Continental', model: 'VikingContact 8', sizeLabel: '205/55 R16 94T XL', width: '205', profile: '55', rim: '16', season: 'Kitkarengas', wholesalePrice: 103.00, stock: 20, delivery: 'Heti Keravan hyllyssä', inKerava: true, rating: 4.9, valueScore: 95, euLabels: 'Polttoaine: B • Melu: 70 dB', cars: ['VAG-205'] },
+          { ean: '6419440421810', type: 'tire', brand: 'Nokian Tyres', model: 'Hakkapeliitta R5 EV', sizeLabel: '235/45 R18 98T XL', width: '235', profile: '45', rim: '18', season: 'Kitkarengas', wholesalePrice: 185.00, stock: 8, delivery: '1–2 arkipäivää', inKerava: false, rating: 4.9, valueScore: 88, euLabels: 'Jääpito: Hyväksytty • Melu: 69 dB', cars: ['TES-326', 'BMW-330'] }
+        ]
       },
       {
-        id: 'ugm-3',
-        type: 'wheel',
-        brand: 'Japan Racing',
-        model: 'JR34 Gloss Black',
-        sizeLabel: '8.5x19" • 5x114.3 • ET40',
-        rim: '19',
-        pcd: '5x114.3',
-        pricePerUnit: 249,
-        delivery: '2–4 arkipäivää',
-        inKerava: false,
-        wholesalerWin: 'Tukku 3 (EU-keskusvarasto) • Nopein saldo (+25% kate)',
-        euLabels: 'Talvikestävä pinnoite • Keskireikä 74.1 mm',
-        cars: ['TES-326']
+        wholesalerName: 'Tukku 3',
+        items: [
+          { ean: '5902211987123', type: 'wheel', brand: 'Japan Racing', model: 'JR34 Gloss Black', sizeLabel: '8.5x19" • 5x114.3 • ET40', rim: '19', pcd: '5x114.3', wholesalePrice: 207.50, stock: 10, delivery: '2–4 arkipäivää', inKerava: false, rating: 4.6, valueScore: 76, euLabels: 'Keskireikä 74.1 mm', cars: ['TES-326'] },
+          { ean: '8809234561122', type: 'tire', brand: 'Hankook', model: 'Ventus Prime 4', sizeLabel: '205/55 R16 91V', width: '205', profile: '55', rim: '16', season: 'Kesärengas', wholesalePrice: 74.00, stock: 40, delivery: '2–3 arkipäivää', inKerava: false, rating: 4.6, valueScore: 94, euLabels: 'Polttoaine: B • Märkäpito: A • Melu: 69 dB', cars: ['VAG-205'] },
+          { ean: '3528706149210', type: 'tire', brand: 'Michelin', model: 'Pilot Sport 5', sizeLabel: '235/45 ZR18 (98Y) XL', width: '235', profile: '45', rim: '18', season: 'Kesärengas', wholesalePrice: 136.00, stock: 32, delivery: '2–4 arkipäivää', inKerava: false, rating: 4.8, valueScore: 86, euLabels: 'Polttoaine: C • Märkäpito: A • Melu: 72 dB', cars: ['TES-326', 'BMW-330'] }
+        ]
       },
       {
-        id: 'ugm-4',
-        type: 'wheel',
-        brand: 'Barzetta',
-        model: 'Capitano Black Polished',
-        sizeLabel: '8.0x18" • 5x112 • ET42',
-        rim: '18',
-        pcd: '5x112',
-        pricePerUnit: 149,
-        delivery: '1–2 arkipäivää',
-        inKerava: true,
-        wholesalerWin: 'Tukku 2 (Suomi) • Voitti 2 muuta tukkua (+22% kate)',
-        euLabels: 'Suora sovite VAG / MB / BMW • Kantavuus 750 kg',
-        cars: ['BMW-330', 'VAG-205']
-      },
-      {
-        id: 'ugm-5',
-        type: 'tire',
-        brand: 'Continental',
-        model: 'VikingContact 8',
-        sizeLabel: '205/55 R16 94T XL',
-        width: '205',
-        profile: '55',
-        rim: '16',
-        season: 'Kitkarengas',
-        pricePerUnit: 124,
-        delivery: 'Heti Keravan hyllyssä',
-        inKerava: true,
-        wholesalerWin: 'Oma varasto Kerava • 20 kpl hyllyssä (+23% kate)',
-        euLabels: 'Testivoittaja • Polttoaine: B • Melu: 70 dB',
-        cars: ['VAG-205']
-      },
-      {
-        id: 'ugm-6',
-        type: 'tire',
-        brand: 'Nokian Tyres',
-        model: 'Hakkapeliitta 10',
-        sizeLabel: '225/45 R17 94T XL Nastarengas',
-        width: '225',
-        profile: '45',
-        rim: '17',
-        season: 'Nastarengas',
-        pricePerUnit: 179,
-        delivery: '1–2 arkipäivää',
-        inKerava: false,
-        wholesalerWin: 'Tukku 1 (Suomi) • Tuplanastateknologia (+20% kate)',
-        euLabels: 'Suomalainen huippunasta • Äärimmäinen jääpito',
-        cars: ['BMW-330', 'VAG-205']
-      },
-      {
-        id: 'ugm-7',
-        type: 'wheel',
-        brand: 'Borbet',
-        model: 'Y Titan Matt',
-        sizeLabel: '8.0x18" • 5x108 • ET45',
-        rim: '18',
-        pcd: '5x108',
-        pricePerUnit: 175,
-        delivery: '2–3 arkipäivää',
-        inKerava: false,
-        wholesalerWin: 'Tukku 4 (Saksa / Alcar) • Täysi saldovarmuus (+24% kate)',
-        euLabels: 'ECE-hyväksytty • Volvo / Polestar / Ford',
-        cars: []
-      },
-      {
-        id: 'ugm-8',
-        type: 'wheel',
-        brand: 'GMP Italia',
-        model: 'Drake Anthracite Diamond',
-        sizeLabel: '8.5x19" • 5x112 • ET35',
-        rim: '19',
-        pcd: '5x112',
-        pricePerUnit: 229,
-        delivery: '1–2 arkipäivää',
-        inKerava: true,
-        wholesalerWin: 'Tukku 2 (Suomi) • Etuosto-alennus huomioitu (+26% kate)',
-        euLabels: 'Made in Italy • RS / M-Sport -tyylinen concave',
-        cars: ['BMW-330']
+        wholesalerName: 'Tukku 4',
+        items: [
+          { ean: '4051665034129', type: 'wheel', brand: 'Borbet', model: 'Y Titan Matt', sizeLabel: '8.0x18" • 5x108 • ET45', rim: '18', pcd: '5x108', wholesalePrice: 146.00, stock: 12, delivery: '2–3 arkipäivää', inKerava: false, rating: 4.7, valueScore: 89, euLabels: 'ECE-hyväksytty', cars: [] },
+          { ean: '8056324198745', type: 'wheel', brand: 'GMP Italia', model: 'Drake Anthracite Diamond', sizeLabel: '8.5x19" • 5x112 • ET35', rim: '19', pcd: '5x112', wholesalePrice: 191.00, stock: 8, delivery: '1–2 arkipäivää', inKerava: true, rating: 4.7, valueScore: 82, euLabels: 'Made in Italy', cars: ['BMW-330'] },
+          { ean: '6419440998877', type: 'tire', brand: 'Nokian Tyres', model: 'Hakkapeliitta 10', sizeLabel: '225/45 R17 94T XL', width: '225', profile: '45', rim: '17', season: 'Nastarengas', wholesalePrice: 149.00, stock: 18, delivery: '1–2 arkipäivää', inKerava: false, rating: 4.8, valueScore: 87, euLabels: 'Nastarengas', cars: ['BMW-330', 'VAG-205'] },
+          { ean: '8809234599001', type: 'tire', brand: 'Kumho', model: 'Ecsta PS71', sizeLabel: '225/45 R17 94Y XL', width: '225', profile: '45', rim: '17', season: 'Kesärengas', wholesalePrice: 82.00, stock: 28, delivery: '2–3 arkipäivää', inKerava: false, rating: 4.5, valueScore: 92, euLabels: 'Märkäpito: A • Edullinen sporttirengas', cars: ['BMW-330', 'VAG-205'] }
+        ]
       }
     ];
 
-    // Esimerkkiautot rekisterinumerohaulle
+    function processWholesalerFeeds(feeds) {
+      const mergedByEan = new Map();
+      feeds.forEach(feed => {
+        feed.items.forEach(item => {
+          const widthNum = Number(item.width || 200);
+          const rimNum = Number(item.rim || 16);
+          if (item.stock <= 0 || widthNum > 335 || rimNum > 22 || rimNum < 13) return;
+          const existing = mergedByEan.get(item.ean);
+          if (!existing || item.wholesalePrice < existing.wholesalePrice) {
+            mergedByEan.set(item.ean, { ...item, id: 'ean-' + item.ean });
+          }
+        });
+      });
+      return Array.from(mergedByEan.values());
+    }
+
+    const PRODUCTS = processWholesalerFeeds(WHOLESALER_FEEDS);
+
     const VEHICLES = {
-      'TES-326': {
-        name: 'Tesla Model 3 Long Range AWD (2022)',
-        specs: 'Pulttijako: 5x114.3 • Keskireikä: 64.1 mm • Vakiokoko: 235/45 R18'
-      },
-      'BMW-330': {
-        name: 'BMW 330e xDrive M-Sport G20 (2021)',
-        specs: 'Pulttijako: 5x112 • Keskireikä: 66.6 mm • Suosituskoot: 225/45 R17, 235/45 R18'
-      },
-      'VAG-205': {
-        name: 'Škoda Octavia / VW Golf (2020)',
-        specs: 'Pulttijako: 5x112 • Keskireikä: 57.1 mm • Vakiokoko: 205/55 R16'
-      }
+      'TES-326': { name: 'Esimerkkiprofiili TES-326', specs: 'Pulttijako: 5x114.3 • Vakiokoko: 235/45 R18' },
+      'BMW-330': { name: 'Esimerkkiprofiili BMW-330', specs: 'Pulttijako: 5x112 • Suosituskoot: 225/45 R17, 235/45 R18' },
+      'VAG-205': { name: 'Esimerkkiprofiili VAG-205', specs: 'Pulttijako: 5x112 • Vakiokoko: 205/55 R16' }
     };
 
-    // Sovelluksen tila
     let activeCategory = 'all';
     let activeVehiclePlate = null;
     let customFilterFn = null;
+    let activeSort = 'price-asc';
+    // 'guest' = 0% ale, 'member' = -5% ale, 'company' = -10% ale
+    let authRole = 'guest';
+    let loggedInUserLabel = '';
+    let promoDiscountPercent = 0;
     let cart = [];
 
-    // =========================================================================
-    // 2. VEKTORIGRAFIIKKA RENKAILLE & VANTEILLE (Ei rikkoutuvia ulkoisia kuvia)
-    // =========================================================================
-    function getProductIllustration(type, brand) {
-      if (type === 'wheel') {
-        return `
-          <svg viewBox="0 0 120 120" class="w-28 h-28 mx-auto drop-shadow-[0_10px_15px_rgba(0,0,0,0.8)]">
-            <defs>
-              <radialGradient id="rimGrad" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#374151"/>
-                <stop offset="70%" stop-color="#1F2937"/>
-                <stop offset="100%" stop-color="#111827"/>
-              </radialGradient>
-            </defs>
-            <circle cx="60" cy="60" r="54" fill="url(#rimGrad)" stroke="#9CA3AF" stroke-width="3"/>
-            <circle cx="60" cy="60" r="47" fill="none" stroke="#FF4D1D" stroke-width="1" stroke-opacity="0.6"/>
-            <!-- 5 tuplapuolaa -->
-            <g stroke="#E5E7EB" stroke-width="3.2" stroke-linecap="round">
-              <line x1="60" y1="60" x2="60" y2="12"/>
-              <line x1="60" y1="60" x2="105" y2="45"/>
-              <line x1="60" y1="60" x2="88" y2="99"/>
-              <line x1="60" y1="60" x2="32" y2="99"/>
-              <line x1="60" y1="60" x2="15" y2="45"/>
-            </g>
-            <circle cx="60" cy="60" r="14" fill="#0B0D10" stroke="#FF4D1D" stroke-width="2"/>
-            <text x="60" y="63" text-anchor="middle" fill="#FFFFFF" font-size="7" font-family="Space Grotesk, sans-serif" font-weight="bold">UGM</text>
-          </svg>
-        `;
-      }
-      return `
-        <svg viewBox="0 0 120 120" class="w-28 h-28 mx-auto drop-shadow-[0_10px_15px_rgba(0,0,0,0.8)]">
-          <circle cx="60" cy="60" r="54" fill="#181C24" stroke="#374151" stroke-width="4"/>
-          <circle cx="60" cy="60" r="44" fill="none" stroke="#2D3545" stroke-width="6" stroke-dasharray="6 4"/>
-          <circle cx="60" cy="60" r="32" fill="#0B0D10" stroke="#6B7280" stroke-width="2.5"/>
-          <circle cx="60" cy="60" r="10" fill="#1F2937" stroke="#FF4D1D" stroke-width="1.5"/>
-          <path d="M24 38 A42 42 0 0 1 96 38" fill="none" stroke="#9CA3AF" stroke-width="1.5" stroke-opacity="0.5"/>
-        </svg>
-      `;
+    function getActiveDiscountPercent() {
+      const roleDiscount = authRole === 'company' ? 10 : (authRole === 'member' ? 5 : 0);
+      return Math.max(roleDiscount, promoDiscountPercent);
     }
 
-    // =========================================================================
-    // 3. TUOTTEIDEN RENDERÖINTI & SUODATUS
-    // =========================================================================
+    function calculateUnitPrice(wholesalePrice) {
+      const baseRetail = wholesalePrice * 1.20;
+      const discount = getActiveDiscountPercent();
+      return Math.round(baseRetail * (1 - discount / 100) * 100) / 100;
+    }
+
+    function handleAuthClick() {
+      if (authRole !== 'guest') {
+        authRole = 'guest';
+        loggedInUserLabel = '';
+        updateAuthButtons();
+        renderProducts();
+        updateCartUI();
+        showToast('Kirjauduit ulos.');
+        return;
+      }
+      document.getElementById('auth-modal').classList.remove('hidden');
+    }
+
+    function closeAuthModal() {
+      document.getElementById('auth-modal').classList.add('hidden');
+    }
+
+    function submitLogin(e) {
+      e.preventDefault();
+      const email = document.getElementById('login-email').value.trim().toLowerCase();
+      const isCompanyAccount = /(@yritys\.|yritys|oy\b|ab\b|b2b)/.test(email);
+      authRole = isCompanyAccount ? 'company' : 'member';
+      loggedInUserLabel = email;
+      updateAuthButtons();
+      closeAuthModal();
+      renderProducts();
+      updateCartUI();
+      showToast('Kirjauduttu sisään. Asiakaskohtaiset hinnat päivitetty.');
+    }
+
+    function updateAuthButtons() {
+      const desktopBtn = document.getElementById('auth-btn');
+      const mobileBtn = document.getElementById('mobile-auth-btn');
+      if (authRole !== 'guest') {
+        desktopBtn.textContent = `${loggedInUserLabel} (Kirjaudu ulos)`;
+        desktopBtn.className = 'hidden sm:inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-gold/15 hover:bg-gold/25 border border-gold/50 text-xs sm:text-sm font-semibold text-gold transition';
+        mobileBtn.textContent = `${loggedInUserLabel} (Kirjaudu ulos)`;
+      } else {
+        desktopBtn.textContent = 'Kirjaudu sisään';
+        desktopBtn.className = 'hidden sm:inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-obsidian hover:bg-[#1E222A] border border-slateborder text-xs sm:text-sm font-medium text-gray-200 transition';
+        mobileBtn.textContent = 'Kirjaudu sisään';
+      }
+    }
+
+    function applyPromoCode() {
+      const raw = document.getElementById('promo-input').value.trim().toUpperCase();
+      const statusEl = document.getElementById('promo-status');
+      if (!raw) {
+        promoDiscountPercent = 0;
+        statusEl.textContent = '';
+        renderProducts();
+        updateCartUI();
+        return;
+      }
+      if (raw === 'UGM5' || raw === 'TOMPPA5' || raw === 'ALE5') {
+        promoDiscountPercent = 5;
+        statusEl.innerHTML = `<span class="text-gold font-semibold">✓ Koodi käytössä</span>`;
+        renderProducts();
+        updateCartUI();
+        showToast('Alennuskoodi otettu käyttöön.');
+      } else {
+        statusEl.innerHTML = `<span class="text-red-400">Tuntematon koodi</span>`;
+        showToast('Tarkista alennuskoodi.');
+      }
+    }
+
+    function getProductIllustration(type) {
+      if (type === 'wheel') {
+        return `<svg viewBox="0 0 120 120" class="w-28 h-28 mx-auto"><circle cx="60" cy="60" r="54" fill="#181A1F" stroke="#9CA3AF" stroke-width="3"/><circle cx="60" cy="60" r="47" fill="none" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.7"/><g stroke="#E5E7EB" stroke-width="3.2" stroke-linecap="round"><line x1="60" y1="60" x2="60" y2="12"/><line x1="60" y1="60" x2="105" y2="45"/><line x1="60" y1="60" x2="88" y2="99"/><line x1="60" y1="60" x2="32" y2="99"/><line x1="60" y1="60" x2="15" y2="45"/></g><circle cx="60" cy="60" r="14" fill="#09090B" stroke="#D4AF37" stroke-width="2"/><text x="60" y="63" text-anchor="middle" fill="#E5C158" font-size="7" font-family="Space Grotesk, sans-serif" font-weight="bold">UGM</text></svg>`;
+      }
+      return `<svg viewBox="0 0 120 120" class="w-28 h-28 mx-auto"><circle cx="60" cy="60" r="54" fill="#16181D" stroke="#3F4552" stroke-width="4"/><circle cx="60" cy="60" r="44" fill="none" stroke="#2A2E37" stroke-width="6" stroke-dasharray="6 4"/><circle cx="60" cy="60" r="32" fill="#09090B" stroke="#9CA3AF" stroke-width="2.5"/><circle cx="60" cy="60" r="10" fill="#181A1F" stroke="#D4AF37" stroke-width="1.5"/></svg>`;
+    }
+
+    function changeSort(sortValue) {
+      activeSort = sortValue;
+      renderProducts();
+    }
+
+    function getSortedProducts(list) {
+      const copy = [...list];
+      if (activeSort === 'price-asc') return copy.sort((a, b) => calculateUnitPrice(a.wholesalePrice) - calculateUnitPrice(b.wholesalePrice));
+      if (activeSort === 'price-desc') return copy.sort((a, b) => calculateUnitPrice(b.wholesalePrice) - calculateUnitPrice(a.wholesalePrice));
+      return copy.sort((a, b) => (b.valueScore * 0.65 + b.rating * 7.2 - calculateUnitPrice(b.wholesalePrice) * 0.08) - (a.valueScore * 0.65 + a.rating * 7.2 - calculateUnitPrice(a.wholesalePrice) * 0.08));
+    }
+
+    function formatEur(val) {
+      return val.toFixed(2).replace('.', ',') + ' €';
+    }
+
     function renderProducts() {
       const grid = document.getElementById('product-grid');
-      const showAdmin = document.getElementById('admin-wholesaler-toggle').checked;
       const countEl = document.getElementById('results-count');
       const resetBtn = document.getElementById('reset-filter-btn');
 
-      let filtered = PRODUCTS.filter(p => {
+      const filtered = PRODUCTS.filter(p => {
         if (activeCategory === 'tire' && p.type !== 'tire') return false;
         if (activeCategory === 'wheel' && p.type !== 'wheel') return false;
         if (activeCategory === 'kerava' && !p.inKerava) return false;
@@ -1017,105 +964,66 @@
         return true;
       });
 
-      countEl.textContent = `Näytetään ${filtered.length} tuotetta`;
-      if (activeCategory !== 'all' || activeVehiclePlate || customFilterFn) {
-        resetBtn.classList.remove('hidden');
-      } else {
-        resetBtn.classList.add('hidden');
-      }
+      const sorted = getSortedProducts(filtered);
+      countEl.textContent = `Näytetään ${sorted.length} tuotetta`;
+      resetBtn.classList.toggle('hidden', activeCategory === 'all' && !activeVehiclePlate && !customFilterFn);
 
-      if (filtered.length === 0) {
-        grid.innerHTML = `
-          <div class="col-span-full p-10 rounded-2xl bg-slatecard border border-slateborder text-center space-y-3">
-            <p class="text-white font-display font-bold text-lg">Ei suoria osumia valituilla mitoilla</p>
-            <p class="text-sm text-gray-400">Kokeile tyhjentää rajaukset tai syötä rekisterinumero uudelleen.</p>
-            <button onclick="resetFilters()" class="px-5 py-2.5 rounded-xl bg-racing text-white text-sm font-semibold">Näytä kaikki tuotteet</button>
-          </div>
-        `;
+      if (sorted.length === 0) {
+        grid.innerHTML = `<div class="col-span-full p-10 rounded-2xl bg-slatecard border border-slateborder text-center space-y-3"><p class="text-white font-display font-bold text-lg">Ei osumia valituilla mitoilla</p><button onclick="resetFilters()" class="px-5 py-2.5 rounded-xl bg-gold text-obsidian text-sm font-semibold">Näytä kaikki</button></div>`;
         return;
       }
 
-      grid.innerHTML = filtered.map(p => {
-        const setPrice = p.pricePerUnit * 4;
-        const badgeColor = p.inKerava
-          ? 'bg-emerald-500/15 text-emerald-400 border-emerald-500/30'
-          : 'bg-blue-500/15 text-blue-300 border-blue-500/30';
+      grid.innerHTML = sorted.map(p => {
+        const unitPrice = calculateUnitPrice(p.wholesalePrice);
+        const setPrice = unitPrice * 4;
+        const badgeStyle = p.inKerava ? 'bg-gold/15 text-gold border-gold/35' : 'bg-obsidian text-gray-300 border-slateborder';
 
         return `
-          <article class="group rounded-2xl bg-slatecard border border-slateborder hover:border-racing/60 transition flex flex-col justify-between overflow-hidden">
+          <article class="group rounded-2xl bg-slatecard border border-slateborder hover:border-gold/60 transition flex flex-col justify-between overflow-hidden">
             <div>
-              <!-- Yläosan saatavuusmerkki -->
               <div class="px-4 pt-4 flex items-center justify-between gap-2">
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border text-[11px] font-semibold ${badgeColor}">
-                  <span class="w-1.5 h-1.5 rounded-full ${p.inKerava ? 'bg-emerald-400' : 'bg-blue-400'}"></span>
-                  ${p.delivery}
-                </span>
-                <span class="text-[11px] font-medium text-gray-400">
-                  ${p.type === 'tire' ? p.season : 'Alumiinivanne'}
-                </span>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border text-[11px] font-semibold ${badgeStyle}">${p.delivery}</span>
+                <span class="text-[11px] text-gray-400">★ ${p.rating.toFixed(1)}</span>
               </div>
-
-              <!-- Tuotekuva (SVG) -->
-              <div class="py-6 px-4 bg-gradient-to-b from-transparent to-obsidian/40 group-hover:scale-105 transition duration-300">
-                ${getProductIllustration(p.type, p.brand)}
-              </div>
-
-              <!-- Tuotetiedot -->
+              <div class="py-6 px-4 group-hover:scale-105 transition duration-300">${getProductIllustration(p.type)}</div>
               <div class="px-5 pb-4">
-                <div class="text-xs font-bold uppercase tracking-wider text-racing">${p.brand}</div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-bold uppercase tracking-wider text-gold">${p.brand}</span>
+                  <span class="text-[10px] px-2 py-0.5 rounded bg-obsidian border border-slateborder text-gray-300">${p.type === 'tire' ? p.season : 'Vanne'}</span>
+                </div>
                 <h3 class="font-display font-bold text-lg text-white leading-snug mt-0.5">${p.model}</h3>
                 <p class="text-sm font-medium text-gray-300 mt-1">${p.sizeLabel}</p>
                 <p class="text-[11px] text-gray-500 mt-1.5">${p.euLabels}</p>
-
-                <!-- Ylläpitäjän tukku-esikatselu (Piilotettavissa kytkimestä) -->
-                ${showAdmin ? `
-                  <div class="mt-3 p-2.5 rounded-xl bg-obsidian border border-racing/30 text-[11px] text-gray-300">
-                    <span class="text-racing font-bold block">⚙ Tukkurobotin valinta:</span>
-                    ${p.wholesalerWin}
-                  </div>
-                ` : ''}
               </div>
             </div>
-
-            <!-- Hinta & Ostonappi -->
-            <div class="p-5 pt-4 border-t border-slateborder bg-obsidian/50">
+            <div class="p-5 pt-4 border-t border-slateborder bg-obsidian/60">
               <div class="flex items-baseline justify-between mb-3">
                 <div>
-                  <span class="font-display font-bold text-2xl text-white">${p.pricePerUnit} €</span>
-                  <span class="text-xs text-gray-400">/ kpl</span>
+                  <span class="font-display font-bold text-xl text-white">${formatEur(unitPrice)}</span>
+                  <span class="text-xs text-gray-400"> / kpl</span>
                 </div>
                 <div class="text-right">
-                  <span class="text-xs font-semibold text-gray-300">Sarja (4 kpl): ${setPrice} €</span>
+                  <span class="text-xs font-semibold text-gray-300">4 kpl: ${formatEur(setPrice)}</span>
                   <span class="block text-[10px] text-gray-500">sis. ALV 25,5%</span>
                 </div>
               </div>
-
-              <button onclick="addToCart('${p.id}', 4)" class="w-full py-2.5 px-4 rounded-xl bg-racing hover:bg-racinghover text-white font-semibold text-sm transition flex items-center justify-center gap-2">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/></svg>
-                Lisää sarja (4 kpl) koriin
-              </button>
+              <button onclick="addToCart('${p.id}', 4)" class="w-full py-2.5 px-4 rounded-xl bg-gold hover:bg-goldhover text-obsidian font-semibold text-sm transition">Lisää sarja (4 kpl) koriin</button>
             </div>
           </article>
         `;
       }).join('');
     }
 
-    // =========================================================================
-    // 4. HAKUKONEEN VÄLILEHDET & SUODATUSLOGIIKKA
-    // =========================================================================
     function switchSearchTab(tab) {
-      ['plate', 'tire', 'wheel'].forEach(t => {
+      ['tire', 'wheel', 'plate'].forEach(t => {
         const btn = document.getElementById(`tab-${t}`);
         const panel = document.getElementById(`panel-${t}`);
-        if (t === tab) {
-          btn.className = 'py-2.5 px-3 rounded-lg text-xs sm:text-sm font-semibold bg-racing text-white shadow transition';
-          btn.setAttribute('aria-selected', 'true');
-          panel.classList.remove('hidden');
-        } else {
-          btn.className = 'py-2.5 px-3 rounded-lg text-xs sm:text-sm font-semibold text-gray-400 hover:text-white transition';
-          btn.setAttribute('aria-selected', 'false');
-          panel.classList.add('hidden');
-        }
+        const active = t === tab;
+        btn.className = active
+          ? 'py-2.5 px-3 rounded-lg text-xs sm:text-sm font-semibold bg-gold text-obsidian shadow transition'
+          : 'py-2.5 px-3 rounded-lg text-xs sm:text-sm font-semibold text-gray-400 hover:text-white transition';
+        btn.setAttribute('aria-selected', String(active));
+        panel.classList.toggle('hidden', !active);
       });
     }
 
@@ -1126,29 +1034,18 @@
 
     function searchByPlate() {
       const raw = document.getElementById('plate-input').value.trim().toUpperCase();
-      if (!raw) {
-        showToast('Syötä rekisterinumero (esim. TES-326 tai BMW-330)');
-        return;
-      }
-
-      const vehicle = VEHICLES[raw] || {
-        name: `Ajoneuvo ${raw} (Traficom-haku)`,
-        specs: 'Pulttijako: 5x112 • Keskireikä: 66.6 mm • Suosituskoko: 235/45 R18'
-      };
-
+      if (!raw) return showToast('Syötä esimerkkirekisterinumero.');
+      const vehicle = VEHICLES[raw] || { name: `Esimerkki ${raw}`, specs: 'Traficom-haku ei ole vielä aktiivinen.' };
       activeVehiclePlate = VEHICLES[raw] ? raw : 'BMW-330';
       activeCategory = 'all';
       customFilterFn = null;
-
       document.getElementById('vehicle-name').textContent = vehicle.name;
       document.getElementById('vehicle-specs').textContent = vehicle.specs;
       document.getElementById('vehicle-result-banner').classList.remove('hidden');
-      document.getElementById('catalog-heading').textContent = `Sopivat tuotteet autoon ${raw}`;
-
+      document.getElementById('catalog-heading').textContent = `Esimerkkituotteet: ${raw}`;
       updateCategoryButtons('all');
       renderProducts();
       document.getElementById('tuotteet').scrollIntoView({ behavior: 'smooth' });
-      showToast(`Haettiin sopivat renkaat ja vanteet autolle ${raw}`);
     }
 
     function searchByTire() {
@@ -1156,21 +1053,10 @@
       const p = document.getElementById('tire-profile').value;
       const r = document.getElementById('tire-rim').value;
       const s = document.getElementById('tire-season').value;
-
       activeVehiclePlate = null;
       activeCategory = 'tire';
       document.getElementById('vehicle-result-banner').classList.add('hidden');
-
-      customFilterFn = item => {
-        if (item.type !== 'tire') return false;
-        if (w !== 'all' && item.width !== w) return false;
-        if (p !== 'all' && item.profile !== p) return false;
-        if (r !== 'all' && item.rim !== r) return false;
-        if (s !== 'all' && item.season !== s) return false;
-        return true;
-      };
-
-      document.getElementById('catalog-heading').textContent = `Rengashaku: ${w === 'all' ? '' : w + '/'}${p === 'all' ? '' : p + ' '}R${r === 'all' ? '' : r}`;
+      customFilterFn = item => item.type === 'tire' && (w === 'all' || item.width === w) && (p === 'all' || item.profile === p) && (r === 'all' || item.rim === r) && (s === 'all' || item.season === s);
       updateCategoryButtons('tire');
       renderProducts();
       document.getElementById('tuotteet').scrollIntoView({ behavior: 'smooth' });
@@ -1179,19 +1065,10 @@
     function searchByWheel() {
       const r = document.getElementById('wheel-rim').value;
       const pcd = document.getElementById('wheel-pcd').value;
-
       activeVehiclePlate = null;
       activeCategory = 'wheel';
       document.getElementById('vehicle-result-banner').classList.add('hidden');
-
-      customFilterFn = item => {
-        if (item.type !== 'wheel') return false;
-        if (r !== 'all' && item.rim !== r) return false;
-        if (pcd !== 'all' && item.pcd !== pcd) return false;
-        return true;
-      };
-
-      document.getElementById('catalog-heading').textContent = `Vannehaku: ${r === 'all' ? '' : r + '" '}• ${pcd === 'all' ? 'Kaikki jaot' : pcd}`;
+      customFilterFn = item => item.type === 'wheel' && (r === 'all' || item.rim === r) && (pcd === 'all' || item.pcd === pcd);
       updateCategoryButtons('wheel');
       renderProducts();
       document.getElementById('tuotteet').scrollIntoView({ behavior: 'smooth' });
@@ -1200,7 +1077,6 @@
     function applySeoPreset(label, urlPath, criteria) {
       activeVehiclePlate = null;
       document.getElementById('vehicle-result-banner').classList.add('hidden');
-
       if (criteria.pcd) {
         activeCategory = 'wheel';
         customFilterFn = item => item.type === 'wheel' && item.pcd === criteria.pcd;
@@ -1208,12 +1084,11 @@
         activeCategory = 'tire';
         customFilterFn = item => item.type === 'tire' && item.width === criteria.width && item.rim === criteria.rim;
       }
-
       document.getElementById('catalog-heading').textContent = label;
       updateCategoryButtons(activeCategory);
       renderProducts();
       document.getElementById('tuotteet').scrollIntoView({ behavior: 'smooth' });
-      showToast(`SEO-laskeutumissivu: ${urlPath}`);
+      showToast(`Polku: ${urlPath}`);
     }
 
     function filterCatalog(cat) {
@@ -1225,11 +1100,9 @@
 
     function updateCategoryButtons(cat) {
       document.querySelectorAll('.filter-btn').forEach(btn => {
-        if (btn.dataset.filter === cat) {
-          btn.className = 'filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white text-obsidian transition';
-        } else {
-          btn.className = 'filter-btn px-4 py-2 rounded-xl text-sm font-medium bg-slatecard text-gray-300 hover:text-white border border-slateborder transition';
-        }
+        btn.className = btn.dataset.filter === cat
+          ? 'filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-gold text-obsidian transition'
+          : 'filter-btn px-4 py-2 rounded-xl text-sm font-medium bg-slatecard text-gray-300 hover:text-gold border border-slateborder transition';
       });
     }
 
@@ -1237,6 +1110,8 @@
       activeCategory = 'all';
       activeVehiclePlate = null;
       customFilterFn = null;
+      activeSort = 'price-asc';
+      document.getElementById('sort-select').value = 'price-asc';
       document.getElementById('plate-input').value = '';
       document.getElementById('vehicle-result-banner').classList.add('hidden');
       document.getElementById('catalog-heading').textContent = 'Suosituimmat renkaat ja vanteet';
@@ -1244,26 +1119,18 @@
       renderProducts();
     }
 
-    // =========================================================================
-    // 5. OSTOSKORI & MODAALIT
-    // =========================================================================
     function addToCart(productId, qty) {
       const product = PRODUCTS.find(p => p.id === productId);
       if (!product) return;
-
-      const existing = cart.find(item => item.id === productId);
-      if (existing) {
-        existing.qty += qty;
-      } else {
-        cart.push({ ...product, qty });
-      }
-
+      const existing = cart.find(i => i.id === productId);
+      if (existing) existing.qty += qty;
+      else cart.push({ id: productId, qty });
       updateCartUI();
-      showToast(`Lisättiin koriin: ${product.brand} ${product.model} (${qty} kpl)`);
+      showToast(`Lisätty koriin: ${product.brand} ${product.model} (${qty} kpl)`);
     }
 
     function removeFromCart(productId) {
-      cart = cart.filter(item => item.id !== productId);
+      cart = cart.filter(i => i.id !== productId);
       updateCartUI();
     }
 
@@ -1272,65 +1139,54 @@
       const itemsEl = document.getElementById('cart-items');
       const shippingEl = document.getElementById('cart-shipping');
       const totalEl = document.getElementById('cart-total');
+      const discountRowEl = document.getElementById('cart-discount-row');
+      const discountAmountEl = document.getElementById('cart-discount-amount');
 
-      const totalQty = cart.reduce((sum, i) => sum + i.qty, 0);
-      badge.textContent = totalQty;
+      badge.textContent = cart.reduce((s, i) => s + i.qty, 0);
 
-      if (cart.length === 0) {
-        itemsEl.innerHTML = `
-          <div class="text-center py-12 text-gray-400 text-sm">
-            <p class="font-medium text-gray-300 mb-1">Ostoskorisi on tyhjä</p>
-            <p class="text-xs">Valitse renkaat tai vanteet tuotevalikoimasta.</p>
-          </div>
-        `;
+      if (!cart.length) {
+        itemsEl.innerHTML = '<div class="text-center py-12 text-gray-400 text-sm">Ostoskori on tyhjä.</div>';
+        discountRowEl.classList.add('hidden');
         shippingEl.textContent = '0,00 €';
         totalEl.textContent = '0,00 €';
         return;
       }
 
-      let subtotal = 0;
-      itemsEl.innerHTML = cart.map(item => {
-        const lineTotal = item.pricePerUnit * item.qty;
-        subtotal += lineTotal;
-        return `
-          <div class="p-3.5 rounded-xl bg-obsidian border border-slateborder flex items-start justify-between gap-3">
-            <div>
-              <div class="text-xs font-bold text-racing">${item.brand}</div>
-              <div class="text-sm font-semibold text-white">${item.model}</div>
-              <div class="text-xs text-gray-400 mt-0.5">${item.sizeLabel}</div>
-              <div class="text-xs text-gray-300 mt-1.5 font-medium">${item.qty} kpl × ${item.pricePerUnit} € = <strong class="text-white">${lineTotal} €</strong></div>
-            </div>
-            <button onclick="removeFromCart('${item.id}')" class="text-xs text-gray-500 hover:text-red-400 p-1">Poista</button>
-          </div>
-        `;
+      let baseSubtotal = 0;
+      let discountedSubtotal = 0;
+
+      itemsEl.innerHTML = cart.map(entry => {
+        const item = PRODUCTS.find(p => p.id === entry.id);
+        if (!item) return '';
+        const unitPrice = calculateUnitPrice(item.wholesalePrice);
+        const line = unitPrice * entry.qty;
+        baseSubtotal += (item.wholesalePrice * 1.20) * entry.qty;
+        discountedSubtotal += line;
+        return `<div class="p-3.5 rounded-xl bg-obsidian border border-slateborder flex items-start justify-between gap-3"><div><div class="text-xs font-bold text-gold">${item.brand}</div><div class="text-sm font-semibold text-white">${item.model}</div><div class="text-xs text-gray-400">${item.sizeLabel}</div><div class="text-xs text-gray-300 mt-1.5">${entry.qty} × ${formatEur(unitPrice)} = <strong class="text-white">${formatEur(line)}</strong></div></div><button onclick="removeFromCart('${item.id}')" class="text-xs text-gray-500 hover:text-red-400">Poista</button></div>`;
       }).join('');
 
+      const saved = Math.max(0, baseSubtotal - discountedSubtotal);
+      if (saved > 0) {
+        discountRowEl.classList.remove('hidden');
+        discountAmountEl.textContent = '-' + formatEur(saved);
+      } else {
+        discountRowEl.classList.add('hidden');
+      }
+
       const shipping = Number(document.getElementById('delivery-method').value || 0);
-      shippingEl.textContent = `${shipping.toFixed(2).replace('.', ',')} €`;
-      totalEl.textContent = `${(subtotal + shipping).toFixed(2).replace('.', ',')} €`;
+      shippingEl.textContent = formatEur(shipping);
+      totalEl.textContent = formatEur(discountedSubtotal + shipping);
     }
 
     function toggleCart() {
-      const drawer = document.getElementById('cart-drawer');
-      const overlay = document.getElementById('cart-overlay');
-      const isClosed = drawer.classList.contains('translate-x-full');
-
-      if (isClosed) {
-        drawer.classList.remove('translate-x-full');
-        overlay.classList.remove('hidden');
-      } else {
-        drawer.classList.add('translate-x-full');
-        overlay.classList.add('hidden');
-      }
+      document.getElementById('cart-drawer').classList.toggle('translate-x-full');
+      document.getElementById('cart-overlay').classList.toggle('hidden');
     }
 
     function checkoutDemo() {
-      if (cart.length === 0) {
-        showToast('Lisää ensin tuotteita ostoskoriin!');
-        return;
-      }
+      if (!cart.length) return showToast('Lisää ensin tuotteita koriin.');
       toggleCart();
-      showToast('Kassa-demo: Tässä kohtaa avautuu Klarna / Paytrail -maksunäkymä.');
+      showToast('Kassa-demo: maksunäkymä toteutetaan kauppa-alustalla.');
     }
 
     function openBookingModal(serviceName) {
@@ -1345,7 +1201,7 @@
     function submitBooking(e) {
       e.preventDefault();
       closeBookingModal();
-      showToast('Kiitos! Ajanvarauspyyntö lähetetty Keravan hallille.');
+      showToast('Ajanvarauspyyntö lähetetty (demo).');
     }
 
     function toggleMobileMenu() {
@@ -1358,12 +1214,9 @@
       document.getElementById('toast-msg').textContent = message;
       toast.classList.remove('translate-y-24', 'opacity-0');
       clearTimeout(toastTimeout);
-      toastTimeout = setTimeout(() => {
-        toast.classList.add('translate-y-24', 'opacity-0');
-      }, 3600);
+      toastTimeout = setTimeout(() => toast.classList.add('translate-y-24', 'opacity-0'), 3400);
     }
 
-    // Alustus sivun latautuessa
     window.addEventListener('DOMContentLoaded', () => {
       renderProducts();
       updateCartUI();
